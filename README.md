@@ -36,7 +36,7 @@ Daily auto-updated list of **285 live, verified India fresher, off-campus, and i
 
 ## Live Board Overview
 
-- **Last synced:** `Thu, 03 Dec 2026 20:24:18 UTC`
+- **Last synced:** `Thu, 03 Dec 2026 20:30:16 UTC`
 - **Live verified roles in this README:** **285** across **209** employers
 - **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 490,000+ Open Jobs](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
 
