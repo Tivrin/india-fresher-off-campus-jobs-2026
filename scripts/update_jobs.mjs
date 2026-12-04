@@ -353,7 +353,7 @@ ${rows}
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated list of **${totalJobs} live, verified India fresher, off-campus, and internship openings** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**490,000+ open job postings across 36,000+ employers**).
+Daily auto-updated list of **${totalJobs} live, verified India fresher, off-campus, and internship openings** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -379,7 +379,7 @@ Daily auto-updated list of **${totalJobs} live, verified India fresher, off-camp
 
 - **Last synced:** \`${updatedHuman}\`
 - **Live verified roles in this README:** **${totalJobs}** across **${distinctEmployers}** employers
-- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 490,000+ Open Jobs](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
+- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 600,000+ Open Opportunities](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
 
 | Category | Open Roles | Focus |
 | :--- | :---: | :--- |
