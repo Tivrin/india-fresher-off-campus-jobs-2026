@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://tivrin.com">
+<a href="https://tivrin.com/go/github">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-white-2400.png" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tivrin/.github/main/profile/assets/tivrin-logo-2400.png" />
@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **197 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **197 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -31,6 +31,12 @@ Daily auto-updated list of **285 live, verified India fresher, off-campus, and i
 </div>
 
 > **Tip — Apply 10x faster:** Install the [**AI Job Copilot by Tivrin Chrome Extension**](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) to autofill Workday, Greenhouse, Lever, Ashby, Google Forms, and employer career portals in **1 click** from your saved resume profile. Star this repo to track fresh off-campus drives every morning!
+
+**Query live roles & stated salaries directly inside Claude, ChatGPT, or Cursor (MCP):**
+
+```bash
+claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
+```
 
 ---
 
@@ -52,11 +58,12 @@ Daily auto-updated list of **285 live, verified India fresher, off-campus, and i
 
 ## Prepare Before You Apply
 
+- [**National Campus Leaderboard**](https://tivrin.com/colleges/leaderboard) — Explore verified campus placement hubs, off-campus drives, and top campus-hiring employers across India.
 - [**ATS Resume Score & Tailor**](https://tivrin.com/tools/resume-score) — Check keyword fit and tailor your resume to any role before applying.
 - [**CTC to In-Hand Salary Calculator**](https://tivrin.com/tools/salary-calculator) — Compare FY 2026–27 monthly in-hand pay across tax regimes, PF, and offers.
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify any job link, recruiter email, or offer letter against official employer career portals.
 - [**Graded Job Simulations**](https://tivrin.com/simulations) & [**Domain Certifications**](https://tivrin.com/courses) — Earn verifiable skill proofs that stand out on fresher applications.
-- [**Search Live Jobs in Claude, ChatGPT or Cursor (MCP)**](https://github.com/tivrin/tivrin-mcp-server) — Connect `https://tivrin.com/mcp/public` with zero sign-in.
+- [**Search Live Jobs in Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server)) with zero sign-in.
 
 ---
 
