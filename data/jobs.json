@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:44:06.149Z",
+  "updated_at": "2026-12-08T14:59:11.236Z",
   "source": "https://tivrin.com/mcp/public",
   "total_jobs": 285,
   "categories": [
@@ -189,19 +189,6 @@
           "posted_on": "2026-12-07",
           "posted_short": "Dec 7",
           "url": "https://tivrin.com/jobs/math-programmer-lean-4-weekday-ai-india-781194"
-        },
-        {
-          "job_id": 779886,
-          "employer": "Parexel International India safety services",
-          "title": "Software Engineer",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/software-engineer-parexel-international-india-safety-services-hyderabad-779886"
         },
         {
           "job_id": 781056,
@@ -852,6 +839,19 @@
           "posted_on": "2026-12-07",
           "posted_short": "Dec 7",
           "url": "https://tivrin.com/jobs/technical-specialist-data-engg-birlasoft-noida-781351"
+        },
+        {
+          "job_id": 781334,
+          "employer": "Capgemini",
+          "title": "Software Engineer",
+          "location": "Navi Mumbai",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/software-engineer-capgemini-navi-mumbai-781334"
         }
       ]
     },
@@ -1238,19 +1238,6 @@
           "url": "https://tivrin.com/jobs/data-engineer-synechron-pune-780213"
         },
         {
-          "job_id": 779890,
-          "employer": "UnitedHealth Group (Optum)",
-          "title": "AI/ML Engineer",
-          "location": "Noida",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/ai-ml-engineer-unitedhealth-group-optum-noida-779890"
-        },
-        {
           "job_id": 778892,
           "employer": "Cogneesol",
           "title": "Cogneesol Hiring",
@@ -1433,19 +1420,6 @@
           "url": "https://tivrin.com/jobs/performance-and-reward-analyst-icon-india-clinical-chennai-781028"
         },
         {
-          "job_id": 779956,
-          "employer": "Flextronics",
-          "title": "Analyst - WW Materials",
-          "location": "Pune",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/analyst-ww-materials-flextronics-pune-779956"
-        },
-        {
           "job_id": 778718,
           "employer": "Levistraussandco",
           "title": "Associate Analyst - Insights",
@@ -1470,6 +1444,19 @@
           "posted_on": "2026-12-04",
           "posted_short": "Dec 4",
           "url": "https://tivrin.com/jobs/associate-esg-analyst-fitsol-chennai-769612"
+        },
+        {
+          "job_id": 779890,
+          "employer": "UnitedHealth Group (Optum)",
+          "title": "AI/ML Engineer",
+          "location": "Noida",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/ai-ml-engineer-unitedhealth-group-optum-noida-779890"
         },
         {
           "job_id": 779101,
@@ -1574,6 +1561,19 @@
           "posted_on": "2026-12-06",
           "posted_short": "Dec 6",
           "url": "https://tivrin.com/jobs/ai-engineer-as-deutsche-bank-pune-775189"
+        },
+        {
+          "job_id": 781204,
+          "employer": "Weekday AI",
+          "title": "Risk Analyst",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "1–4 yrs",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/risk-analyst-weekday-ai-bengaluru-781204"
         }
       ]
     },
@@ -1620,19 +1620,6 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/intern-finance-span-bengaluru-784606"
-        },
-        {
-          "job_id": 779882,
-          "employer": "State Street",
-          "title": "Intern",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/intern-state-street-bengaluru-779882"
         },
         {
           "job_id": 773687,
@@ -1841,6 +1828,19 @@
           "posted_on": "2026-12-06",
           "posted_short": "Dec 6",
           "url": "https://tivrin.com/jobs/retrofit-solutions-associate-engineer-intern-airbus-bengaluru-774839"
+        },
+        {
+          "job_id": 779882,
+          "employer": "State Street",
+          "title": "Intern",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/intern-state-street-bengaluru-779882"
         },
         {
           "job_id": 779721,
@@ -2526,19 +2526,6 @@
           "url": "https://tivrin.com/jobs/research-associate-guidepoint-gurugram-783795"
         },
         {
-          "job_id": 779957,
-          "employer": "Flextronics",
-          "title": "Associate Engineer, Engineering Change Management",
-          "location": "Pune",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/associate-engineer-engineering-change-management-flextronics-pune-779957"
-        },
-        {
           "job_id": 783718,
           "employer": "Z1 Tech",
           "title": "Associate - Product Management",
@@ -2654,6 +2641,19 @@
           "posted_on": "2026-12-04",
           "posted_short": "Dec 4",
           "url": "https://tivrin.com/jobs/associate-product-manager-fitsol-gurugram-769610"
+        },
+        {
+          "job_id": 791827,
+          "employer": "Umicore",
+          "title": "Financial Planning & Analysis Professional",
+          "location": "Pune",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/financial-planning-and-analysis-professional-umicore-pune-791827"
         },
         {
           "job_id": 785164,
@@ -2890,19 +2890,6 @@
           "url": "https://tivrin.com/jobs/billing-specialist-i-aecom-bengaluru-780678"
         },
         {
-          "job_id": 779945,
-          "employer": "Havas",
-          "title": "Fund Accountant",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/fund-accountant-havas-bengaluru-779945"
-        },
-        {
           "job_id": 777862,
           "employer": "Bizmatics",
           "title": "Account Receivable Associate",
@@ -2927,6 +2914,19 @@
           "posted_on": "2026-12-07",
           "posted_short": "Dec 7",
           "url": "https://tivrin.com/jobs/account-receivable-associate-altera-digital-health-india-india-776005"
+        },
+        {
+          "job_id": 791653,
+          "employer": "JDA",
+          "title": "IN-Technical Consultant - Consulting",
+          "location": "Coimbatore",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/in-technical-consultant-consulting-jda-coimbatore-791653"
         },
         {
           "job_id": 784270,
@@ -3059,6 +3059,19 @@
           "url": "https://tivrin.com/jobs/food-and-beverage-controller-marriott-amritsar-783308"
         },
         {
+          "job_id": 779945,
+          "employer": "Havas",
+          "title": "Fund Accountant",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/fund-accountant-havas-bengaluru-779945"
+        },
+        {
           "job_id": 779612,
           "employer": "Maersk GSC (India) P.L.",
           "title": "Liner Accountant",
@@ -3070,19 +3083,6 @@
           "posted_on": "2026-12-07",
           "posted_short": "Dec 7",
           "url": "https://tivrin.com/jobs/liner-accountant-maersk-gsc-india-p-l-pune-779612"
-        },
-        {
-          "job_id": 779577,
-          "employer": "Kellogg Brown & Root Engineering & Construction",
-          "title": "Accountant",
-          "location": "Chennai",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/accountant-kellogg-brown-and-root-engineering-and-construction-chennai-779577"
         }
       ]
     },
@@ -3547,19 +3547,6 @@
           "url": "https://tivrin.com/jobs/engineer-production-planning-larsen-and-toubro-coimbatore-780142"
         },
         {
-          "job_id": 779950,
-          "employer": "Flextronics",
-          "title": "Engineer - Production",
-          "location": "Sriperumbudur",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/engineer-production-flextronics-sriperumbudur-779950"
-        },
-        {
           "job_id": 791523,
           "employer": "Qualcomm",
           "title": "RTL Design Engineer",
@@ -3571,19 +3558,6 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/rtl-design-engineer-qualcomm-bengaluru-791523"
-        },
-        {
-          "job_id": 784933,
-          "employer": "Quest Global",
-          "title": "RTL Design Engineer",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-08",
-          "posted_short": "Dec 8",
-          "url": "https://tivrin.com/jobs/rtl-design-engineer-quest-global-bengaluru-784933"
         },
         {
           "job_id": 784664,
@@ -3703,19 +3677,6 @@
           "url": "https://tivrin.com/jobs/am-electrical-projects-rehlko-energy-pune-781081"
         },
         {
-          "job_id": 779838,
-          "employer": "Cisco",
-          "title": "ASIC Engineering Technical Leader",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-07",
-          "posted_short": "Dec 7",
-          "url": "https://tivrin.com/jobs/asic-engineering-technical-leader-cisco-bengaluru-779838"
-        },
-        {
           "job_id": 783699,
           "employer": "Cushman & Wakefield Property Management Services",
           "title": "Fire Safety Officer",
@@ -3740,6 +3701,45 @@
           "posted_on": "2026-12-08",
           "posted_short": "Dec 8",
           "url": "https://tivrin.com/jobs/civil-engineer-land-development-stantec-pune-783644"
+        },
+        {
+          "job_id": 783626,
+          "employer": "Hitachi",
+          "title": "Project Engineer",
+          "location": "Chennai",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-08",
+          "posted_short": "Dec 8",
+          "url": "https://tivrin.com/jobs/project-engineer-hitachi-chennai-783626"
+        },
+        {
+          "job_id": 781508,
+          "employer": "Assystem",
+          "title": "Civil Engineer – Steel Structures",
+          "location": "Chennai",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/civil-engineer-steel-structures-assystem-chennai-781508"
+        },
+        {
+          "job_id": 780271,
+          "employer": "RE1055 GE Renewable Energy Technologies",
+          "title": "Site EHS Coordinator",
+          "location": "Vadodara",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-07",
+          "posted_short": "Dec 7",
+          "url": "https://tivrin.com/jobs/site-ehs-coordinator-re1055-ge-renewable-energy-technologies-vadodara-780271"
         }
       ]
     }
