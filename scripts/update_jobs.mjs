@@ -353,7 +353,7 @@ ${rows}
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated list of **${totalJobs} live, verified India fresher, off-campus, and internship openings** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**600,000+ open opportunities across 33,000+ employers**).
+Daily auto-updated list of **${totalJobs} live, verified India fresher, off-campus, and internship openings** across **${distinctEmployers} employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -385,7 +385,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 - **Last synced:** \`${updatedHuman}\`
 - **Live verified roles in this README:** **${totalJobs}** across **${distinctEmployers}** employers
-- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 600,000+ Open Opportunities](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
+- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 465,000+ Open Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
 
 | Category | Open Roles | Focus |
 | :--- | :---: | :--- |
@@ -400,7 +400,8 @@ ${summaryRows}
 - [**CTC to In-Hand Salary Calculator**](https://tivrin.com/tools/salary-calculator) — Compare FY 2026–27 monthly in-hand pay across tax regimes, PF, and offers.
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify any job link, recruiter email, or offer letter against official employer career portals.
 - [**Graded Job Simulations**](https://tivrin.com/simulations) & [**Domain Certifications**](https://tivrin.com/courses) — Earn verifiable skill proofs that stand out on fresher applications.
-- [**Search Live Jobs in Claude, ChatGPT or Cursor (MCP)**](https://tivrin.com/go/github) — Connect \`https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server)) with zero sign-in.
+- [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026) · [**Download Mobile & Desktop Apps**](https://tivrin.com/download) · [**1-Click Browser Extension**](https://tivrin.com/extension)
+- [**Query Live Jobs in Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — Connect \`https://tivrin.com/mcp/public\` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector)) with zero sign-in.
 
 ---
 
