@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **195 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
+Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **195 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -44,7 +44,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 - **Last synced:** `Tue, 08 Dec 2026 14:59:11 UTC`
 - **Live verified roles in this README:** **285** across **195** employers
-- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 465,000+ Open Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/tivrin/global-remote-jobs-2026)
+- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 500,000+ Verified Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/Tivrin/global-remote-jobs-2026)
 
 | Category | Open Roles | Focus |
 | :--- | :---: | :--- |
@@ -64,7 +64,12 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 - [**Job Authenticity Checker**](https://tivrin.com/check) — Verify any job link, recruiter email, or offer letter against official employer career portals.
 - [**Graded Job Simulations**](https://tivrin.com/simulations) & [**Domain Certifications**](https://tivrin.com/courses) — Earn verifiable skill proofs that stand out on fresher applications.
 - [**2026 Hiring Pulse Report**](https://tivrin.com/reports/hiring-pulse-2026) · [**Download Mobile & Desktop Apps**](https://tivrin.com/download) · [**1-Click Browser Extension**](https://tivrin.com/extension)
-- [**Query Live Jobs in Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector)) with zero sign-in.
+- [**Global Visa Sponsor & Eligibility Checker**](https://tivrin.com/tools/visa-checker) — Look up US H-1B, UK Skilled Worker, and Singapore EP sponsors + 5-country eligibility.
+- [**ATS Resume vs JD Match**](https://tivrin.com/tools/jd-match) — Grade resume-to-JD alignment and extract missing must-have skills.
+- [**Global Offer Compare**](https://tivrin.com/tools/offer-compare) — Compare competing total compensation, RSU equity, and tax across currencies.
+- [**100%-Remote Global Jobs Feed (10,700+ Roles)**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across 28 global markets.
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** Connect `https://tivrin.com/mcp/public` or run `npx -y github:Tivrin/tivrin-mcp-server` ([Connector Guide](https://tivrin.com/connector)).
+- [**Query Live Jobs in Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector)) with zero sign-in.
 
 ---
 
@@ -425,6 +430,6 @@ Found a great off-campus drive or want to improve filtering? Read [CONTRIBUTING.
 
 <div align="center">
 
-Built by [**Tivrin**](https://tivrin.com) · [Chrome Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/tivrin/tivrin-mcp-server) · [LinkedIn](https://www.linkedin.com/company/tivrin) · [YouTube](https://www.youtube.com/@tivrin)
+Built by [**Tivrin**](https://tivrin.com) · [Chrome Extension](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · [iOS](https://apps.apple.com/in/app/id6831881624) · [Android](https://play.google.com/store/apps/details?id=com.highlisted.app) · [MCP Server](https://github.com/Tivrin/tivrin-mcp-server) · [LinkedIn](https://www.linkedin.com/company/tivrin) · [YouTube](https://www.youtube.com/@tivrin)
 
 </div>
