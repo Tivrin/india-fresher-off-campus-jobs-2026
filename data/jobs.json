@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:38:50.748Z",
+  "updated_at": "2026-12-18T10:07:28.168Z",
   "source": "https://tivrin.com/mcp/public",
   "total_jobs": 285,
   "categories": [
@@ -9,13 +9,26 @@
       "count": 65,
       "jobs": [
         {
+          "job_id": 1889994,
+          "employer": "Kotak Mahindra Bank",
+          "title": "Software Engineering III_SUPPORT SERVICES_0748__1047770",
+          "location": "Karnataka",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-17",
+          "posted_short": "Dec 17",
+          "url": "https://tivrin.com/jobs/software-engineering-iii-support-services-0748-1047770-kotak-mahindra-bank-karnataka-1889994"
+        },
+        {
           "job_id": 1889393,
           "employer": "Kotak Mahindra Bank",
           "title": "Associate III-Application Developer_SUPPORT SERVICES_0749__1113107",
           "location": "Telangana",
           "work_mode": "On-site",
           "job_type": "Full-time",
-          "experience": "Junior level",
+          "experience": "Fresher",
           "pay": null,
           "posted_on": "2026-12-16",
           "posted_short": "Dec 16",
@@ -35,17 +48,17 @@
           "url": "https://tivrin.com/jobs/intern-flexibles-technipfmc-hyderabad-1845528"
         },
         {
-          "job_id": 1888866,
-          "employer": "Kotak Mahindra Bank",
-          "title": "Software Developer Engineer 2_Digital Banking Kotak 811-Regional…",
-          "location": "Karnataka",
-          "work_mode": "On-site",
+          "job_id": 1892324,
+          "employer": "ARM",
+          "title": "Engineer",
+          "location": "Bengaluru (Hybrid)",
+          "work_mode": "Hybrid",
           "job_type": "Full-time",
           "experience": "Junior level",
           "pay": null,
-          "posted_on": "2026-12-17",
-          "posted_short": "Dec 17",
-          "url": "https://tivrin.com/jobs/software-developer-engineer-2-digital-banking-kotak-811-regional-sales-bengaluru-kotak-mahindra-bank-karnataka-1888866"
+          "posted_on": "2026-12-16",
+          "posted_short": "Dec 16",
+          "url": "https://tivrin.com/jobs/engineer-arm-bengaluru-1892324"
         },
         {
           "job_id": 1843661,
@@ -74,17 +87,17 @@
           "url": "https://tivrin.com/jobs/full-stack-engineer-astrazeneca-chennai-1843497"
         },
         {
-          "job_id": 1889233,
+          "job_id": 1888866,
           "employer": "Kotak Mahindra Bank",
-          "title": "Software Engineering I_SUPPORT SERVICES_0748__1087543",
-          "location": "Maharashtra",
+          "title": "Software Developer Engineer 2_Digital Banking Kotak 811-Regional…",
+          "location": "Karnataka",
           "work_mode": "On-site",
           "job_type": "Full-time",
           "experience": "Junior level",
           "pay": null,
-          "posted_on": "2026-12-16",
-          "posted_short": "Dec 16",
-          "url": "https://tivrin.com/jobs/software-engineering-i-support-services-0748-1087543-kotak-mahindra-bank-maharashtra-1889233"
+          "posted_on": "2026-12-17",
+          "posted_short": "Dec 17",
+          "url": "https://tivrin.com/jobs/software-developer-engineer-2-digital-banking-kotak-811-regional-sales-bengaluru-kotak-mahindra-bank-karnataka-1888866"
         },
         {
           "job_id": 1848504,
@@ -178,6 +191,19 @@
           "url": "https://tivrin.com/jobs/cloud-operations-engineer-aptos-bengaluru-1843503"
         },
         {
+          "job_id": 1840806,
+          "employer": "span",
+          "title": "QA Engineer",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/qa-engineer-span-bengaluru-1840806"
+        },
+        {
           "job_id": 1849698,
           "employer": "Eurofins",
           "title": ".Net Fullstack Engineer",
@@ -256,19 +282,6 @@
           "url": "https://tivrin.com/jobs/dot-net-fullstack-developer-angular-eurofins-bengaluru-1849696"
         },
         {
-          "job_id": 1840806,
-          "employer": "span",
-          "title": "QA Engineer",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-14",
-          "posted_short": "Dec 14",
-          "url": "https://tivrin.com/jobs/qa-engineer-span-bengaluru-1840806"
-        },
-        {
           "job_id": 1633881,
           "employer": "Mydbops",
           "title": "Associate Database Engineer",
@@ -280,6 +293,19 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/associate-database-engineer-mydbops-bengaluru-1633881"
+        },
+        {
+          "job_id": 1630933,
+          "employer": "Havas",
+          "title": "Junior Power Platform Developer",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/junior-power-platform-developer-havas-bengaluru-1630933"
         },
         {
           "job_id": 1640710,
@@ -384,19 +410,6 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/intern-technology-emerson-noida-1568260"
-        },
-        {
-          "job_id": 1630933,
-          "employer": "Havas",
-          "title": "Junior Power Platform Developer",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/junior-power-platform-developer-havas-bengaluru-1630933"
         },
         {
           "job_id": 1628451,
@@ -581,19 +594,6 @@
           "url": "https://tivrin.com/jobs/child-development-therapist-paid-training-cortica-neurodevelopmental-kolkata-1740381"
         },
         {
-          "job_id": 1668553,
-          "employer": "NTT Data",
-          "title": "Networking TS Systems Integration Specialist",
-          "location": "Bengaluru (Hybrid)",
-          "work_mode": "Hybrid",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/networking-ts-systems-integration-specialist-ntt-data-bengaluru-1668553"
-        },
-        {
           "job_id": 1649734,
           "employer": "Dalmia Bharat Group",
           "title": "Technical Services Engineer - Chengalpet 2",
@@ -618,6 +618,19 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/technical-services-engineer-kanchipuram-2-dalmia-bharat-group-chennai-1649735"
+        },
+        {
+          "job_id": 1668553,
+          "employer": "NTT Data",
+          "title": "Networking TS Systems Integration Specialist",
+          "location": "Bengaluru (Hybrid)",
+          "work_mode": "Hybrid",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/networking-ts-systems-integration-specialist-ntt-data-bengaluru-1668553"
         },
         {
           "job_id": 1648672,
@@ -698,6 +711,45 @@
           "url": "https://tivrin.com/jobs/jr-software-testing-engineer-resavenue-quality-assurance-avenuesai-pune-1734203"
         },
         {
+          "job_id": 1630968,
+          "employer": "Birlasoft",
+          "title": "Subcontractor- SAP",
+          "location": "Hinjawadi",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/subcontractor-sap-birlasoft-hinjawadi-1630968"
+        },
+        {
+          "job_id": 1630964,
+          "employer": "Birlasoft",
+          "title": "CDM Subcontractor",
+          "location": "Hinjawadi",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/cdm-subcontractor-birlasoft-hinjawadi-1630964"
+        },
+        {
+          "job_id": 1630748,
+          "employer": "Birlasoft",
+          "title": "Snaplogic - Technical Specialist-App Development",
+          "location": "Bengaluru, Himachal Pradesh",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/snaplogic-technical-specialist-app-development-birlasoft-bengaluru-1630748"
+        },
+        {
           "job_id": 1521565,
           "employer": "Solvative",
           "title": "Junior Boomi Developer",
@@ -709,19 +761,6 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/junior-boomi-developer-solvative-ahmedabad-1521565"
-        },
-        {
-          "job_id": 1649663,
-          "employer": "MoonPay",
-          "title": "Solutions Engineer",
-          "location": "Bengaluru (Hybrid)",
-          "work_mode": "Hybrid",
-          "job_type": "Full-time",
-          "experience": "1–2 yrs",
-          "pay": "₹10k a month",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/solutions-engineer-moonpay-bengaluru-1649663"
         },
         {
           "job_id": 1544683,
@@ -776,6 +815,19 @@
           "url": "https://tivrin.com/jobs/test-automation-engineer-ultraviolette-carrers-bengaluru-1575328"
         },
         {
+          "job_id": 1630261,
+          "employer": "Inheritx",
+          "title": "Jr. QA Engineer (Manual + Automation)",
+          "location": "Ahmedabad",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "1–2 yrs",
+          "pay": "₹20k–₹30k a month",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/jr-qa-engineer-manual-automation-inheritx-ahmedabad-1630261"
+        },
+        {
           "job_id": 1522668,
           "employer": "Orange Business",
           "title": "Cybersecurity Specialist-Pentest",
@@ -800,58 +852,6 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/puzzle-solver-coding-weekday-ai-india-1542415"
-        },
-        {
-          "job_id": 1542337,
-          "employer": "Weekday AI",
-          "title": "Media Programmer (Audio, Video, Graphics & 3D)",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "job_type": "Contract",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/media-programmer-audio-video-graphics-and-3d-weekday-ai-india-1542337"
-        },
-        {
-          "job_id": 1471714,
-          "employer": "Reactive Markets",
-          "title": "C++ Software Engineer",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/c-software-engineer-reactive-markets-india-1471714"
-        },
-        {
-          "job_id": 1233650,
-          "employer": "Tivrin",
-          "title": "App Tester (QA)",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "job_type": "Part-time",
-          "experience": "0–2 yrs",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/app-tester-qa-tivrin-remote-1233650"
-        },
-        {
-          "job_id": 1542214,
-          "employer": "Weekday AI",
-          "title": "Cybersecurity Expert",
-          "location": "Remote",
-          "work_mode": "Remote",
-          "job_type": "Contract",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/cybersecurity-expert-weekday-ai-india-1542214"
         }
       ]
     },
@@ -860,6 +860,19 @@
       "title": "Data, Analytics & ML",
       "count": 55,
       "jobs": [
+        {
+          "job_id": 1892325,
+          "employer": "ARM",
+          "title": "AI/ML Automation Engineer",
+          "location": "Bengaluru (Hybrid)",
+          "work_mode": "Hybrid",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-16",
+          "posted_short": "Dec 16",
+          "url": "https://tivrin.com/jobs/ai-ml-automation-engineer-arm-bengaluru-1892325"
+        },
         {
           "job_id": 1849690,
           "employer": "Eurofins",
@@ -1264,6 +1277,32 @@
           "url": "https://tivrin.com/jobs/analyst-fts-kpmg-global-services-gurugram-1633416"
         },
         {
+          "job_id": 1630951,
+          "employer": "Birlasoft",
+          "title": "Specialist Business Analyst",
+          "location": "Hinjawadi",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/specialist-business-analyst-birlasoft-hinjawadi-1630951"
+        },
+        {
+          "job_id": 1630664,
+          "employer": "American Express",
+          "title": "Analyst-Risk Management",
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "0–2 yrs",
+          "pay": null,
+          "posted_on": "2026-12-11",
+          "posted_short": "Dec 11",
+          "url": "https://tivrin.com/jobs/analyst-risk-management-american-express-gurugram-1630664"
+        },
+        {
           "job_id": 964004,
           "employer": "eClerx",
           "title": "Analyst",
@@ -1381,6 +1420,32 @@
           "url": "https://tivrin.com/jobs/aws-data-and-agentic-ai-engineer-bedrock-and-agentcore-ascendion-pune-1542567"
         },
         {
+          "job_id": 1675858,
+          "employer": "Genpact",
+          "title": "Analyst, Intelligent Data Management 5B",
+          "location": "Gurugram",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/analyst-intelligent-data-management-5b-genpact-gurugram-1675858"
+        },
+        {
+          "job_id": 1891517,
+          "employer": "LTIMindtree",
+          "title": "Specialist - Data Engineering",
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/specialist-data-engineering-ltimindtree-hyderabad-1891517"
+        },
+        {
           "job_id": 1846754,
           "employer": "Quest Global",
           "title": "MS Fabric Data Engineer",
@@ -1433,30 +1498,30 @@
           "url": "https://tivrin.com/jobs/assoc-dir-ddit-usandi-techproduct-intl-web-novartis-acc-hyderabad-1432678"
         },
         {
-          "job_id": 1630951,
-          "employer": "Birlasoft",
-          "title": "Specialist Business Analyst",
-          "location": "Hinjawadi",
+          "job_id": 1631773,
+          "employer": "Avnet",
+          "title": "Data Scientist",
+          "location": "India",
           "work_mode": "On-site",
           "job_type": "Full-time",
           "experience": "Junior level",
           "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/specialist-business-analyst-birlasoft-hinjawadi-1630951"
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/data-scientist-avnet-india-1631773"
         },
         {
-          "job_id": 1630664,
-          "employer": "American Express",
-          "title": "Analyst-Risk Management",
-          "location": "Gurugram",
+          "job_id": 1631677,
+          "employer": "Xoriant",
+          "title": "Data Engineer",
+          "location": "Pune",
           "work_mode": "On-site",
           "job_type": "Full-time",
-          "experience": "0–2 yrs",
+          "experience": "Junior level",
           "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/analyst-risk-management-american-express-gurugram-1630664"
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/data-engineer-xoriant-pune-1631677"
         },
         {
           "job_id": 1548142,
@@ -1509,71 +1574,6 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/analyst-platform-operations-kapture-cx-delhi-1629309"
-        },
-        {
-          "job_id": 971964,
-          "employer": "Aera Technology",
-          "title": "Associate Data Scientist – Modeling, Analytics & Pipelines",
-          "location": "Pune",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "1–3 yrs",
-          "pay": null,
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/associate-data-scientist-modeling-analytics-and-pipelines-aera-technology-pune-971964"
-        },
-        {
-          "job_id": 904150,
-          "employer": "Emcm",
-          "title": "Jul'26 : Area Support - India Junior Analyst, Process",
-          "location": "Gurugram",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/jul-26-area-support-india-junior-analyst-process-emcm-gurugram-904150"
-        },
-        {
-          "job_id": 881361,
-          "employer": "Razorpay",
-          "title": "Associate Business Analyst",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/associate-business-analyst-razorpay-bengaluru-881361"
-        },
-        {
-          "job_id": 1542047,
-          "employer": "Corning",
-          "title": "Scientist (Job Location- Baner, Pune)",
-          "location": "Gurugram, Pune",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "0–5 yrs",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/scientist-job-location-baner-pune-corning-pune-1542047"
-        },
-        {
-          "job_id": 1631773,
-          "employer": "Avnet",
-          "title": "Data Scientist",
-          "location": "India",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/data-scientist-avnet-india-1631773"
         }
       ]
     },
@@ -1582,6 +1582,19 @@
       "title": "Internships",
       "count": 60,
       "jobs": [
+        {
+          "job_id": 1891760,
+          "employer": "Keka Technologies",
+          "title": "SEO Intern",
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-17",
+          "posted_short": "Dec 17",
+          "url": "https://tivrin.com/jobs/seo-intern-keka-technologies-hyderabad-1891760"
+        },
         {
           "job_id": 1846458,
           "employer": "Marsh McLennan",
@@ -1607,6 +1620,32 @@
           "posted_on": "2026-12-14",
           "posted_short": "Dec 14",
           "url": "https://tivrin.com/jobs/embedded-intern-constelli-hyderabad-1734570"
+        },
+        {
+          "job_id": 1894541,
+          "employer": "PUMA",
+          "title": "Intern Accessories Design",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-15",
+          "posted_short": "Dec 15",
+          "url": "https://tivrin.com/jobs/intern-accessories-design-puma-bengaluru-1894541"
+        },
+        {
+          "job_id": 1894537,
+          "employer": "PUMA",
+          "title": "Intern Sports Marketing",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/intern-sports-marketing-puma-bengaluru-1894537"
         },
         {
           "job_id": 1632661,
@@ -1843,32 +1882,6 @@
           "url": "https://tivrin.com/jobs/digital-marketing-intern-medigita-digital-nest-hyderabad-1734077"
         },
         {
-          "job_id": 1642310,
-          "employer": "MetaTaaraka AI Innovations",
-          "title": "AI Enterprise Solutions Engineer",
-          "location": "India",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": "₹3k–₹3.5k a month",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/ai-enterprise-solutions-engineer-metataaraka-ai-innovations-india-1642310"
-        },
-        {
-          "job_id": 1640026,
-          "employer": "Hcxs",
-          "title": "Intern, Restructuring",
-          "location": "Delhi",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": null,
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/intern-restructuring-hcxs-delhi-1640026"
-        },
-        {
           "job_id": 1730808,
           "employer": "Reliance Jio",
           "title": "Jio Home Service Intern",
@@ -1893,6 +1906,32 @@
           "posted_on": "2026-12-11",
           "posted_short": "Dec 11",
           "url": "https://tivrin.com/jobs/jio-digital-repair-intern-reliance-jio-tarn-taran-1730804"
+        },
+        {
+          "job_id": 1642310,
+          "employer": "MetaTaaraka AI Innovations",
+          "title": "AI Enterprise Solutions Engineer",
+          "location": "India",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": "₹3k–₹3.5k a month",
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/ai-enterprise-solutions-engineer-metataaraka-ai-innovations-india-1642310"
+        },
+        {
+          "job_id": 1640026,
+          "employer": "Hcxs",
+          "title": "Intern, Restructuring",
+          "location": "Delhi",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/intern-restructuring-hcxs-delhi-1640026"
         },
         {
           "job_id": 1629575,
@@ -1937,7 +1976,7 @@
           "job_id": 1671686,
           "employer": "Belstar Microfinance",
           "title": "GL intern (PM Internship)",
-          "location": "Bhadradri Kothagudem +5 more",
+          "location": "Bhadradri Kothagudem +3 more",
           "work_mode": "On-site",
           "job_type": "Internship",
           "experience": "Internship",
@@ -2168,19 +2207,6 @@
           "url": "https://tivrin.com/jobs/iti-fitter-electronical-electronics-intern-pm-internship-artificial-limbs-manufacturing-corporation-of-india-jaipur-1671577"
         },
         {
-          "job_id": 1671535,
-          "employer": "Belstar Microfinance",
-          "title": "SO Intern (PM Internship)",
-          "location": "Latur",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": "₹14k a month",
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/so-intern-pm-internship-belstar-microfinance-latur-1671535"
-        },
-        {
           "job_id": 781076,
           "employer": "HPE",
           "title": "Intern",
@@ -2335,32 +2361,6 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/hotelier-in-training-ginger-pm-internship-the-indian-hotels-company-gangtok-1671579"
-        },
-        {
-          "job_id": 1671553,
-          "employer": "The Tata Power Company",
-          "title": "Electrical engineering (PM Internship)",
-          "location": "Khordha",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": "₹9k a month",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/electrical-engineering-pm-internship-the-tata-power-company-khordha-1671553"
-        },
-        {
-          "job_id": 1671541,
-          "employer": "Jupiter Wagons",
-          "title": "Maintenance Intern (PM Internship)",
-          "location": "Aurangabad",
-          "work_mode": "On-site",
-          "job_type": "Internship",
-          "experience": "Internship",
-          "pay": "₹9k a month",
-          "posted_on": "2026-12-10",
-          "posted_short": "Dec 10",
-          "url": "https://tivrin.com/jobs/maintenance-intern-pm-internship-jupiter-wagons-aurangabad-1671541"
         }
       ]
     },
@@ -2381,6 +2381,19 @@
           "posted_on": "2026-12-15",
           "posted_short": "Dec 15",
           "url": "https://tivrin.com/jobs/valuations-pricing-associate-2-state-street-pune-1797929"
+        },
+        {
+          "job_id": 1891371,
+          "employer": "Moove",
+          "title": "Recovery Executive - Off Roll",
+          "location": "Hyderabad",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-16",
+          "posted_short": "Dec 16",
+          "url": "https://tivrin.com/jobs/recovery-executive-off-roll-moove-hyderabad-1891371"
         },
         {
           "job_id": 1843660,
@@ -2409,6 +2422,19 @@
           "url": "https://tivrin.com/jobs/relationship-associate-bancassurance-max-life-insurance-vellore-1799262"
         },
         {
+          "job_id": 1841239,
+          "employer": "Marriott International",
+          "title": "Assistant Manager Finance",
+          "location": "Agra",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Fresher",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/assistant-manager-finance-marriott-international-agra-1841239"
+        },
+        {
           "job_id": 1850624,
           "employer": "HDFC ERGO General Insurance",
           "title": "Associate",
@@ -2435,6 +2461,32 @@
           "url": "https://tivrin.com/jobs/industrial-trainee-finance-and-accounts-godesi-mandi-bengaluru-1627497"
         },
         {
+          "job_id": 1894536,
+          "employer": "PUMA",
+          "title": "Intern - Strategy & Insights",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Internship",
+          "experience": "Internship",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/intern-strategy-and-insights-puma-bengaluru-1894536"
+        },
+        {
+          "job_id": 1840903,
+          "employer": "Marriott International",
+          "title": "Finance Executive",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "1–4 yrs",
+          "pay": null,
+          "posted_on": "2026-12-16",
+          "posted_short": "Dec 16",
+          "url": "https://tivrin.com/jobs/finance-executive-marriott-international-bengaluru-1840903"
+        },
+        {
           "job_id": 1840485,
           "employer": "German American Bank",
           "title": "Fraud Investigator",
@@ -2446,6 +2498,19 @@
           "posted_on": "2026-12-16",
           "posted_short": "Dec 16",
           "url": "https://tivrin.com/jobs/fraud-investigator-german-american-bank-jaspur-1840485"
+        },
+        {
+          "job_id": 1891374,
+          "employer": "Moove",
+          "title": "Recovery Executive - Off Roll (Four Wheeler)",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-15",
+          "posted_short": "Dec 15",
+          "url": "https://tivrin.com/jobs/recovery-executive-off-roll-four-wheeler-moove-mumbai-1891374"
         },
         {
           "job_id": 1887420,
@@ -2513,19 +2578,6 @@
           "url": "https://tivrin.com/jobs/accounting-and-taxation-veena-india-1642626"
         },
         {
-          "job_id": 1841239,
-          "employer": "Marriott International",
-          "title": "Assistant Manager Finance",
-          "location": "Agra",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Fresher",
-          "pay": null,
-          "posted_on": "2026-12-14",
-          "posted_short": "Dec 14",
-          "url": "https://tivrin.com/jobs/assistant-manager-finance-marriott-international-agra-1841239"
-        },
-        {
           "job_id": 1632627,
           "employer": "Cogneesol",
           "title": "F&A trainee Batch 2(April)",
@@ -2539,19 +2591,6 @@
           "url": "https://tivrin.com/jobs/fanda-trainee-batch-2-april-cogneesol-mohali-1632627"
         },
         {
-          "job_id": 1840903,
-          "employer": "Marriott International",
-          "title": "Finance Executive",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "1–4 yrs",
-          "pay": null,
-          "posted_on": "2026-12-16",
-          "posted_short": "Dec 16",
-          "url": "https://tivrin.com/jobs/finance-executive-marriott-international-bengaluru-1840903"
-        },
-        {
           "job_id": 1797953,
           "employer": "State Street",
           "title": "Middle Office - Officer",
@@ -2563,6 +2602,19 @@
           "posted_on": "2026-12-14",
           "posted_short": "Dec 14",
           "url": "https://tivrin.com/jobs/middle-office-officer-state-street-hyderabad-1797953"
+        },
+        {
+          "job_id": 1841243,
+          "employer": "Marriott International",
+          "title": "Assistant Financial Controller",
+          "location": "Delhi",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Fresher",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/assistant-financial-controller-marriott-international-delhi-1841243"
         },
         {
           "job_id": 1579295,
@@ -2641,19 +2693,6 @@
           "posted_on": "2026-12-14",
           "posted_short": "Dec 14",
           "url": "https://tivrin.com/jobs/gold-loan-officer-ramanagara-iaamcp-ramanagara-1799446"
-        },
-        {
-          "job_id": 1841243,
-          "employer": "Marriott International",
-          "title": "Assistant Financial Controller",
-          "location": "Delhi",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Fresher",
-          "pay": null,
-          "posted_on": "2026-12-14",
-          "posted_short": "Dec 14",
-          "url": "https://tivrin.com/jobs/assistant-financial-controller-marriott-international-delhi-1841243"
         },
         {
           "job_id": 1671755,
@@ -2745,6 +2784,19 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/finance-assistant-ihcl-taj-hotels-india-1633711"
+        },
+        {
+          "job_id": 1630326,
+          "employer": "Troikaa Group",
+          "title": "SPEKTRA - BE/BM-CALCUTTA NORTH 3",
+          "location": "Kolkata, Ahmedabad",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/spektra-be-bm-calcutta-north-3-troikaa-group-kolkata-1630326"
         },
         {
           "job_id": 1641538,
@@ -2864,6 +2916,19 @@
           "url": "https://tivrin.com/jobs/product-implementation-specialist-us-shift-clickpost-bengaluru-1583144"
         },
         {
+          "job_id": 1776588,
+          "employer": "Peakcreditunion",
+          "title": "Commercial Loan Processor 3",
+          "location": "Remote",
+          "work_mode": "Remote",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/commercial-loan-processor-3-peakcreditunion-odisha-1776588"
+        },
+        {
           "job_id": 1650430,
           "employer": "Spaulding Ridge",
           "title": "Associate- Billing, Accounts Receivable & Collections",
@@ -2877,17 +2942,17 @@
           "url": "https://tivrin.com/jobs/associate-billing-accounts-receivable-and-collections-spaulding-ridge-jaipur-1650430"
         },
         {
-          "job_id": 1630326,
-          "employer": "Troikaa Group",
-          "title": "SPEKTRA - BE/BM-CALCUTTA NORTH 3",
-          "location": "Kolkata, Ahmedabad",
+          "job_id": 1641714,
+          "employer": "Conduent",
+          "title": "Accounting Services Associate I",
+          "location": "Kochi",
           "work_mode": "On-site",
           "job_type": "Full-time",
           "experience": "Junior level",
           "pay": null,
-          "posted_on": "2026-12-12",
-          "posted_short": "Dec 12",
-          "url": "https://tivrin.com/jobs/spektra-be-bm-calcutta-north-3-troikaa-group-kolkata-1630326"
+          "posted_on": "2026-12-10",
+          "posted_short": "Dec 10",
+          "url": "https://tivrin.com/jobs/accounting-services-associate-i-conduent-kochi-1641714"
         },
         {
           "job_id": 1627066,
@@ -3018,71 +3083,6 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/dtdf-drdo-invites-application-for-engagement-of-retired-government-officials-as-consultant-on-contract-basis-defence-research-and-development-organisation-drdo-india-1625124"
-        },
-        {
-          "job_id": 1642393,
-          "employer": "Dexterity Outsourcing Solutions",
-          "title": "Business Process Outsorcing",
-          "location": "India",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "0–2 yrs",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/business-process-outsorcing-dexterity-outsourcing-solutions-india-1642393"
-        },
-        {
-          "job_id": 1641064,
-          "employer": "Wood",
-          "title": "Application Specialist",
-          "location": "Gurugram",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/application-specialist-wood-gurugram-1641064"
-        },
-        {
-          "job_id": 994277,
-          "employer": "The Cigna Group",
-          "title": "HO - Agile Product Owner Associate Advisor",
-          "location": "Hyderabad",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/ho-agile-product-owner-associate-advisor-the-cigna-group-hyderabad-994277"
-        },
-        {
-          "job_id": 987924,
-          "employer": "IN1 Cigna Health Solutions",
-          "title": "HO - Agile Product Owner Associate Advisor",
-          "location": "Hyderabad",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-09",
-          "posted_short": "Dec 9",
-          "url": "https://tivrin.com/jobs/ho-agile-product-owner-associate-advisor-in1-cigna-health-solutions-hyderabad-987924"
-        },
-        {
-          "job_id": 1640612,
-          "employer": "NOV",
-          "title": "Intercompany Specialist",
-          "location": "Kochi",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "1–2 yrs",
-          "pay": null,
-          "posted_on": "2026-12-11",
-          "posted_short": "Dec 11",
-          "url": "https://tivrin.com/jobs/intercompany-specialist-nov-kochi-1640612"
         }
       ]
     },
@@ -3116,6 +3116,19 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/mechanical-engineer-fresher-yash-group-of-industries-wai-1733286"
+        },
+        {
+          "job_id": 1730941,
+          "employer": "Reliance Jio",
+          "title": "Apprentice Engineer",
+          "location": "Mumbai",
+          "work_mode": "On-site",
+          "job_type": "Apprenticeship",
+          "experience": "Fresher",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/apprentice-engineer-reliance-jio-mumbai-1730941"
         },
         {
           "job_id": 1642571,
@@ -3157,19 +3170,6 @@
           "url": "https://tivrin.com/jobs/purchase-executive-rehlko-energy-pune-1889822"
         },
         {
-          "job_id": 1845527,
-          "employer": "TechnipFMC",
-          "title": "Buyer III",
-          "location": "Hyderabad",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Junior level",
-          "pay": null,
-          "posted_on": "2026-12-15",
-          "posted_short": "Dec 15",
-          "url": "https://tivrin.com/jobs/buyer-iii-technipfmc-hyderabad-1845527"
-        },
-        {
           "job_id": 1642610,
           "employer": "Raju Enterprises",
           "title": "Executive Assistant",
@@ -3181,19 +3181,6 @@
           "posted_on": "2026-12-13",
           "posted_short": "Dec 13",
           "url": "https://tivrin.com/jobs/executive-assistant-raju-enterprises-india-1642610"
-        },
-        {
-          "job_id": 1730941,
-          "employer": "Reliance Jio",
-          "title": "Apprentice Engineer",
-          "location": "Mumbai",
-          "work_mode": "On-site",
-          "job_type": "Apprenticeship",
-          "experience": "Fresher",
-          "pay": null,
-          "posted_on": "2026-12-14",
-          "posted_short": "Dec 14",
-          "url": "https://tivrin.com/jobs/apprentice-engineer-reliance-jio-mumbai-1730941"
         },
         {
           "job_id": 1793412,
@@ -3235,6 +3222,19 @@
           "url": "https://tivrin.com/jobs/site-engineer-vkj-infrastructures-kochi-1642535"
         },
         {
+          "job_id": 1892275,
+          "employer": "SGS",
+          "title": "PCN RTFI Coordinator - Adnoc Approved - UAE",
+          "location": "Chennai",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-14",
+          "posted_short": "Dec 14",
+          "url": "https://tivrin.com/jobs/pcn-rtfi-coordinator-adnoc-approved-uae-sgs-chennai-1892275"
+        },
+        {
           "job_id": 1734208,
           "employer": "Sioniq",
           "title": "HR & Admin Executive",
@@ -3272,19 +3272,6 @@
           "posted_on": "2026-12-12",
           "posted_short": "Dec 12",
           "url": "https://tivrin.com/jobs/office-executive-cum-admin-vaghela-and-company-financial-services-vadodara-1642539"
-        },
-        {
-          "job_id": 1642536,
-          "employer": "Naman enterprises",
-          "title": "Naman enterprises",
-          "location": "India",
-          "work_mode": "On-site",
-          "job_type": "Part-time",
-          "experience": "Fresher",
-          "pay": "₹15 L a year",
-          "posted_on": "2026-12-12",
-          "posted_short": "Dec 12",
-          "url": "https://tivrin.com/jobs/naman-enterprises-naman-enterprises-india-1642536"
         },
         {
           "job_id": 1670590,
@@ -3350,6 +3337,19 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/site-trainee-atpl-india-howrah-1642232"
+        },
+        {
+          "job_id": 1841291,
+          "employer": "Marriott International",
+          "title": "Assistant Manager - Purchasing",
+          "location": "Bengaluru",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Fresher",
+          "pay": null,
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/assistant-manager-purchasing-marriott-international-bengaluru-1841291"
         },
         {
           "job_id": 1642467,
@@ -3495,19 +3495,6 @@
           "url": "https://tivrin.com/jobs/junior-service-engineer-vish-computers-coimbatore-1642327"
         },
         {
-          "job_id": 1841291,
-          "employer": "Marriott International",
-          "title": "Assistant Manager - Purchasing",
-          "location": "Bengaluru",
-          "work_mode": "On-site",
-          "job_type": "Full-time",
-          "experience": "Fresher",
-          "pay": null,
-          "posted_on": "2026-12-12",
-          "posted_short": "Dec 12",
-          "url": "https://tivrin.com/jobs/assistant-manager-purchasing-marriott-international-bengaluru-1841291"
-        },
-        {
           "job_id": 1567696,
           "employer": "Quest Diagnostics",
           "title": "Associate Procurement",
@@ -3623,6 +3610,19 @@
           "posted_on": "2026-12-10",
           "posted_short": "Dec 10",
           "url": "https://tivrin.com/jobs/client-engagement-executive-future-return-infrastructure-north-24-parganas-1642259"
+        },
+        {
+          "job_id": 1630325,
+          "employer": "Troikaa Group",
+          "title": "INSTITROY - RBM-DELHI-1",
+          "location": "Delhi, Ahmedabad +1 more",
+          "work_mode": "On-site",
+          "job_type": "Full-time",
+          "experience": "Junior level",
+          "pay": null,
+          "posted_on": "2026-12-12",
+          "posted_short": "Dec 12",
+          "url": "https://tivrin.com/jobs/institroy-rbm-delhi-1-troikaa-group-delhi-1630325"
         },
         {
           "job_id": 1887248,
