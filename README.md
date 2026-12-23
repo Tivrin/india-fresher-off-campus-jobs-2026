@@ -12,7 +12,7 @@
 
 **Apply to any job in 1 click. Never fill out a career portal again.**
 
-Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **185 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
+Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **180 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -42,8 +42,8 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 ## Live Board Overview
 
-- **Last synced:** `Tue, 22 Dec 2026 10:57:17 UTC`
-- **Live verified roles in this README:** **285** across **185** employers
+- **Last synced:** `Wed, 23 Dec 2026 11:00:30 UTC`
+- **Live verified roles in this README:** **285** across **180** employers
 - **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 500,000+ Verified Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/Tivrin/global-remote-jobs-2026)
 
 | Category | Open Roles | Focus |
@@ -79,71 +79,71 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Stipend | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Sprinto** | Forward Deployment Engineer | Remote | Up to ₹10 L a year | Dec 21 | [Apply →](https://tivrin.com/jobs/forward-deployment-engineer-sprinto-bengaluru-2214643) |
+| **Miratech** | Junior Amazon Connect Developer | Mumbai +2 more | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/junior-amazon-connect-developer-miratech-mumbai-2294798) |
+| **Techfaya Innovations** | Junior QA Engineer | Thiruvananthapuram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/junior-qa-engineer-techfaya-innovations-thiruvananthapuram-2223911) |
+| **Ericsson** | Associate Engineer-Fixedline VIDEO | Noida | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/associate-engineer-fixedline-video-ericsson-noida-2228188) |
+| **Jefferies** | Associate - Fullstack Developer - Risk Tech | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/associate-fullstack-developer-risk-tech-jefferies-pune-2187025) |
+| **iCreative Technologies & Aktiv Software** | Junior DevOps Engineer | Ahmedabad | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/junior-devops-engineer-icreative-technologies-and-aktiv-software-ahmedabad-2281355) |
+| **NielsenIQ** | Software Engineer | Chennai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/software-engineer-nielseniq-chennai-2297511) |
+| **Orange Business** | Software Engineer | Gurugram | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/software-engineer-orange-business-gurugram-2288706) |
+| **SAP** | Product Managment for SAP ABAP with AI | Bengaluru | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/product-managment-for-sap-abap-with-ai-sap-bengaluru-2287019) |
+| **HSBC** | AS400, Cobol, DB2 / Consultant Specialist | Pune, Hyderabad | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/as400-cobol-db2-consultant-specialist-hsbc-pune-2228055) |
+| **Amazon** | System Development Engineer, XB Selection Tech and Services | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/system-development-engineer-xb-selection-tech-and-services-amazon-bengaluru-2227890) |
+| **G4S** | Global Security Operations Center | Telangana | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/global-security-operations-center-g4s-india-2284097) |
 | **GP Strategies Career Site** | IT Security Engineer | Remote | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/it-security-engineer-gp-strategies-career-site-india-1995968) |
+| **Wo Health** | AWS Cloud Manager - Fresher | Roorkee | ₹3.6 L–₹4.2 L a year | Dec 18 | [Apply →](https://tivrin.com/jobs/aws-cloud-manager-fresher-wo-health-roorkee-2641186) |
 | **MAX Security Solutions** | Junior Travel Security Specialist | India | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/junior-travel-security-specialist-max-security-solutions-india-1992901) |
+| **Version 1** | SQL Server DBA Consultant | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/sql-server-dba-consultant-version-1-bengaluru-2305940) |
+| **Dhl Group** | Video Coder | Chennai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/video-coder-dhl-group-chennai-2295136) |
+| **Miratech** | Google Dialogflow Engineer | India | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/google-dialogflow-engineer-miratech-india-2294755) |
+| **Miratech** | Amazon Connect Developer | India | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/amazon-connect-developer-miratech-india-2294756) |
+| **ExxonMobil** | Development Planning Advisor - Advanced | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/development-planning-advisor-advanced-exxonmobil-bengaluru-2285149) |
+| **Deloitte India** | Analyst \| Java Full Stack \| Bengaluru \| Oracle | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/analyst-java-full-stack-bengaluru-oracle-deloitte-india-bengaluru-2303529) |
+| **Hero MotoCorp** | Fuel Pump Design & Development | Jaipur | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/fuel-pump-design-and-development-hero-motocorp-jaipur-2228680) |
+| **Qualcomm** | Engineer Graphics SW kernel developer | Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/engineer-graphics-sw-kernel-developer-qualcomm-hyderabad-2215078) |
+| **Deloitte India** | Analyst \| Java Developer/Java Script \| Delhi \| Operations, Industry &… | Delhi | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/analyst-java-developer-java-script-delhi-operations-industry-and-domain-solutions-digigov-deloitte-india-delhi-2303274) |
+| **Expleo** | Software QE Analyst | Chennai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/software-qe-analyst-expleo-chennai-1995925) |
+| **Amazon** | System Development Engineer, Amazon Global Logistics | Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/system-development-engineer-amazon-global-logistics-amazon-hyderabad-2227647) |
+| **Deloitte India** | Consultant \| Middleware \| Bengaluru \| Engineering \| Platform Development &… | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/consultant-middleware-bengaluru-engineering-platform-development-and-integration-deloitte-india-bengaluru-2303135) |
+| **Yash Technologies** | Contractor - SAP FICO on Public Cloud Job | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/contractor-sap-fico-on-public-cloud-job-yash-technologies-bengaluru-2292858) |
+| **Micron Technology** | Industrial Hygienist Specialist | Gujarat | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/industrial-hygienist-specialist-micron-technology-gujarat-2226560) |
+| **Thermo Fisher Scientific** | Software Test Engineer I | Hyderabad, Andhra Pradesh | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/software-test-engineer-i-thermo-fisher-scientific-hyderabad-2289451) |
+| **Danaher** | Engineer, Computer Software Assurance | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/engineer-computer-software-assurance-danaher-bengaluru-2287419) |
+| **Danaher** | Custom Upgrade Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/custom-upgrade-engineer-danaher-pune-2287416) |
+| **ExxonMobil** | 2027INH - IGA Developer (Full Stack) | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/2027inh-iga-developer-full-stack-exxonmobil-bengaluru-2285147) |
+| **DTCC** | Mainframe Operations Engineer | Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/mainframe-operations-engineer-dtcc-hyderabad-2281079) |
+| **Efds** | Full Stack Engineer | Chennai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-efds-chennai-1991957) |
+| **Efds** | SAP S/4 MM Functional Consultant/Integration | Chennai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/sap-s-4-mm-functional-consultant-integration-efds-chennai-1991956) |
+| **Truviq** | ServiceNow SPM Developer | Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/servicenow-spm-developer-truviq-hyderabad-2279751) |
+| **Agivant** | Product Software Engineer (C++) | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/product-software-engineer-c-agivant-pune-2270174) |
+| **Jobs \| CCTech** | PLM/PDM Solutions Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/plm-pdm-solutions-engineer-jobs-cctech-pune-2246300) |
+| **Arting Digital** | SAP Fiori Ui5 Consultant | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/sap-fiori-ui5-consultant-arting-digital-bengaluru-2234027) |
+| **Deloitte Consulting India** | Mendix Developer | Mumbai | ₹2 L–₹4 L a year | Dec 18 | [Apply →](https://tivrin.com/jobs/mendix-developer-deloitte-consulting-india-mumbai-2666430) |
+| **Orange Business** | Cloud Specialist | Gurugram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/cloud-specialist-orange-business-gurugram-2288704) |
+| **Agivant** | DevSecOps Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/devsecops-engineer-agivant-pune-2270176) |
+| **Agivant** | DevOps Engineer (EDA) | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/devops-engineer-eda-agivant-pune-2270173) |
 | **Texas Instruments** | Test Engineer | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/test-engineer-texas-instruments-bengaluru-1990264) |
+| **Air Arabia** | Security Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/security-engineer-air-arabia-pune-2304924) |
+| **Cisco** | Security Engineer, Directory Services | Bengaluru, Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/security-engineer-directory-services-cisco-bengaluru-2293690) |
 | **MAX Security Solutions** | Junior Tactical Analyst | Remote | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/junior-tactical-analyst-max-security-solutions-india-1992899) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | SAP -SD - Associate | Bengaluru | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/sap-sd-associate-pricewaterhousecoopers-service-delivery-center-bangalore-bengaluru-2649183) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | SAP - ABAP - Associate | Bengaluru, Chennai | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/sap-abap-associate-pricewaterhousecoopers-service-delivery-center-bangalore-bengaluru-2649172) |
+| **Hilton** | Engineering Associate | Goa | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/engineering-associate-hilton-goa-1947852) |
+| **Hilton** | Engineering Associate \| HVAC \| Conrad Bengaluru | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/engineering-associate-hvac-conrad-bengaluru-hilton-bengaluru-1947843) |
+| **Iron Mountain** | Junior Associate | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/junior-associate-iron-mountain-bengaluru-2639657) |
+| **Genpact** | Tech Associate, Cloud & Infra Services 5B | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/tech-associate-cloud-and-infra-services-5b-genpact-bengaluru-2665798) |
 | **Expleo** | Associate Software QA Analyst | Chennai, Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/associate-software-qa-analyst-expleo-chennai-1947883) |
-| **Expleo** | Workday Automation Test Analyst | Pune | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/workday-automation-test-analyst-expleo-pune-1947886) |
-| **Black Box Careers** | Senior Associate - IAM | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/senior-associate-iam-black-box-careers-bengaluru-1947954) |
-| **Aptos** | Cloud Operations Engineer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/cloud-operations-engineer-aptos-bengaluru-1843503) |
-| **Flight Centre Travel Group** | MOB testing - BEC | Wellington | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/mob-testing-bec-flight-centre-travel-group-wellington-2152980) |
-| **Mantra Digital** | QA Engineer – Manual, Automation & AI-Assisted Testing | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/qa-engineer-manual-automation-and-ai-assisted-testing-mantra-digital-bengaluru-1999684) |
-| **Macecareers** | Quality Assurance Assistant (P2) | Noida | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/quality-assurance-assistant-p2-macecareers-noida-1999386) |
-| **Hippo Video** | Manual Test Engineer | Chennai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/manual-test-engineer-hippo-video-chennai-1996146) |
-| **Testvox** | Mobile Automation Tester – Playwright | Navi Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/mobile-automation-tester-playwright-testvox-navi-mumbai-1996025) |
-| **Testvox** | Mobile Manual QA | Navi Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/mobile-manual-qa-testvox-navi-mumbai-1996023) |
-| **UST** | Golang Developer III - Software Engineering | Chennai +2 | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/golang-developer-iii-software-engineering-ust-chennai-1947493) |
-| **UST** | Java Fullstack Developer | Bengaluru | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/java-fullstack-developer-ust-bengaluru-1947463) |
-| **UST** | OpenText Exstream Developer | Bengaluru | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/opentext-exstream-developer-ust-bengaluru-1947413) |
-| **Papigen** | AI-Enabled Full Stack Developer (React / .NET / Azure) | India | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/ai-enabled-full-stack-developer-react-net-azure-papigen-india-1990356) |
-| **Eurofins** | .Net Angular Developer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/net-angular-developer-eurofins-bengaluru-1849697) |
-| **Eurofins** | Dot Net Fullstack Developer (Angular) | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/dot-net-fullstack-developer-angular-eurofins-bengaluru-1849696) |
-| **Expand My Business** | QA Engineer | Gurugram | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/qa-engineer-expand-my-business-gurugram-1992001) |
-| **span** | QA Engineer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/qa-engineer-span-bengaluru-1840806) |
-| **Altraize** | Network Security Engineer | Jaipur | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/network-security-engineer-altraize-jaipur-1990379) |
-| **Altraize** | SIEM Engineer | Jaipur | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/siem-engineer-altraize-jaipur-1990378) |
-| **Altraize** | WAF & CDN Security Engineer | Jaipur, Delhi, Gurugram +1 more | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/waf-and-cdn-security-engineer-altraize-jaipur-1990377) |
-| **bazaronweb** | Online Promotion Intern | Lucknow | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/online-promotion-intern-bazaronweb-lucknow-2210094) |
-| **District Administration Ballari** | Applications are invited to the post of Technical Programmer (Out-Sourced)… | Ballari | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/applications-are-invited-to-the-post-of-technical-programmer-out-sourced-to-election-branch-deputy-commissioner-office-bellary-district-administration-ballari-ballari-1606662) |
-| **HPE** | Software Engineer – Networking Platform Validation & Automation | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/software-engineer-networking-platform-validation-and-automation-hpe-bengaluru-2132823) |
-| **IBM** | Application Developer-AWS Cloud FullStack | Bengaluru (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/application-developer-aws-cloud-fullstack-ibm-bengaluru-1677486) |
-| **Accenture** | Full Stack Engineer - Agents | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-agents-accenture-bengaluru-2148850) |
-| **IBM** | Technical Consultant-AI Integration | Pune (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/technical-consultant-ai-integration-ibm-pune-1677240) |
-| **IBM** | Package Consultant-ServiceNow | Hyderabad (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/package-consultant-servicenow-ibm-hyderabad-1677238) |
-| **Accenture** | Full Stack Engineer- Experience | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-experience-accenture-bengaluru-2148849) |
-| **Orion Innovation** | Full Stack Engineer | India | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/full-stack-engineer-orion-innovation-india-1668264) |
-| **Cortica - Neurodevelopmental** | Child Development Therapist (Paid Training) | Kolkata | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/child-development-therapist-paid-training-cortica-neurodevelopmental-kolkata-1740381) |
-| **Dalmia Bharat Group** | Technical Services Engineer - Chengalpet 2 | Chennai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/technical-services-engineer-chengalpet-2-dalmia-bharat-group-chennai-1649734) |
-| **Dalmia Bharat Group** | Technical Services Engineer - Kanchipuram 2 | Chennai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/technical-services-engineer-kanchipuram-2-dalmia-bharat-group-chennai-1649735) |
-| **NTT Data** | Networking TS Systems Integration Specialist | Bengaluru (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/networking-ts-systems-integration-specialist-ntt-data-bengaluru-1668553) |
-| **Tech Data Advanced** | Vendor Operations Specialist- Netapp & Oracle | Mumbai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/vendor-operations-specialist-netapp-and-oracle-tech-data-advanced-mumbai-2124010) |
-| **NICE** | Specialist Forward Deployed Engineer | Mumbai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/specialist-forward-deployed-engineer-nice-mumbai-1648672) |
-| **Empower Global Business Services** | Engineer Quality-3 | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/engineer-quality-3-empower-global-business-services-bengaluru-1447354) |
-| **Ivanti** | iOS Software Engineer | India | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/ios-software-engineer-ivanti-india-1544683) |
-| **Kotak Mahindra Bank** | Team Member-Quality Assurance_SUPPORT SERVICES_0141_1288_1113035 | Maharashtra | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/team-member-quality-assurance-support-services-0141-1288-1113035-kotak-mahindra-bank-maharashtra-1456294) |
-| **Fa Extu Saasfaprod1** | Software Development Engineer in Test | India | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/software-development-engineer-in-test-fa-extu-saasfaprod1-india-1650610) |
-| **Ultraviolette Carrers** | Test Automation Engineer | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/test-automation-engineer-ultraviolette-carrers-bengaluru-1575328) |
-| **Orange Business** | Cybersecurity Specialist-Pentest | Gurugram | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/cybersecurity-specialist-pentest-orange-business-gurugram-1522668) |
-| **Capgemini** | Cybersecurity TPRM SME | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/cybersecurity-tprm-sme-capgemini-bengaluru-1616662) |
-| **Tivrin** | App Tester (QA) | Remote | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/app-tester-qa-tivrin-remote-1233650) |
-| **Weekday AI** | Cybersecurity Expert | Remote | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/cybersecurity-expert-weekday-ai-india-1542214) |
-| **Hostin Services** | Cloud Consultant Intern (Public Sector) | Pune | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/cloud-consultant-intern-public-sector-hostin-services-pune-1629179) |
-| **Eurofins** | Associate Information Security Analyst | Bengaluru | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/associate-information-security-analyst-eurofins-bengaluru-1849693) |
-| **Human Interest** | Partner Development Representative | Uttarakhand | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/partner-development-representative-human-interest-uttarakhand-1745277) |
-| **NTT Data** | Medical Recs Coding & Transc. Assoc. | India | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/medical-recs-coding-and-transc-assoc-ntt-data-india-1668639) |
-| **Capgemini** | Mobile App Developer - IOS Developer | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/mobile-app-developer-ios-developer-capgemini-bengaluru-1616684) |
-| **Capgemini** | Mobile App Developers - Android Developer | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/mobile-app-developers-android-developer-capgemini-bengaluru-1616682) |
-| **Orange Business** | Cloud Specialist | Gurugram | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/cloud-specialist-orange-business-gurugram-1527251) |
-| **TraceLink** | Cloud Engineer I | Pune | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/cloud-engineer-i-tracelink-pune-1669037) |
-| **Birlasoft** | Technical Specialist-Cloud & Infra Engg | Noida | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/technical-specialist-cloud-and-infra-engg-birlasoft-noida-1630747) |
-| **Infosys** | Emarsys Cloud Consultant | Nagpur | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/emarsys-cloud-consultant-infosys-nagpur-2214085) |
-| **Seemycampus** | Educational Counselor | Jaipur | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/educational-counselor-seemycampus-com-jaipur-2212894) |
-| **Hexaware Technologies** | Security Track Consultant | India | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/security-track-consultant-hexaware-technologies-india-1581821) |
-| **Composio** | Member Technical Staff - Cloud Infrastructure | India | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/member-technical-staff-cloud-infrastructure-composio-india-1438238) |
-| **Novartis ACC** | Specialist DDIT US&I DevOps Engineering | Hyderabad | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/specialist-ddit-usandi-devops-engineering-novartis-acc-hyderabad-1432674) |
-| **LTM** | Devops - Azure | Kolkata | ₹15 L–₹25 L a year | Dec 9 | [Apply →](https://tivrin.com/jobs/devops-azure-ltm-kolkata-2208685) |
-| **Go Digital Technology Consulting** | Software Tester (Manual & Automation) | Mumbai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/software-tester-manual-and-automation-go-digital-technology-consulting-mumbai-1630213) |
+| **Emerson** | Applications and Systems Engineer 3 | Chennai | See listing | Dec 20 | [Apply →](https://tivrin.com/jobs/applications-and-systems-engineer-3-emerson-chennai-2238914) |
+| **Boston Consulting Group** | Delivery AI Software Engineer | Bengaluru | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/delivery-ai-software-engineer-boston-consulting-group-bengaluru-2666330) |
+| **Bayer** | Postdoctoral Researcher - Chemical Process Development | Vapi | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/postdoctoral-researcher-chemical-process-development-bayer-vapi-2639847) |
+| **GE Aerospace** | Software Engineer | Bengaluru | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/software-engineer-ge-aerospace-bengaluru-2633482) |
+| **Allcareers** | Child Development Therapist (Paid Training) | Kolkata | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/child-development-therapist-paid-training-allcareers-kolkata-2630231) |
+| **Deloitte Consulting India** | SAP ABAP Developer | Delhi | ₹2 L–₹3.5 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/sap-abap-developer-deloitte-consulting-india-delhi-2668508) |
+| **Spectrum Talent Management** | C++ Developer | Secunderabad | ₹4 L–₹7.5 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/c-developer-spectrum-talent-management-secunderabad-2668371) |
+| **LTM** | Python | Pune | ₹15 L–₹20 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/python-ltm-pune-2667855) |
+| **Johnson Controls** | QA Analyst | Pune | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/qa-analyst-johnson-controls-pune-2667794) |
+| **Exxon Mobil** | IAM Support Analyst | Bengaluru | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/iam-support-analyst-exxon-mobil-bengaluru-2667484) |
 
 <p align="right"><a href="#india-fresher-off-campus--internship-jobs-2026">↑ Back to top</a></p>
 
@@ -155,61 +155,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Stipend | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Wood Mackenzie** | Data Associate - Data Centres (LangGate) | Gurugram | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/data-associate-data-centres-langgate-wood-mackenzie-gurugram-2283313) |
+| **Yash Technologies** | Trainee - AI Job | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/trainee-ai-job-yash-technologies-bengaluru-2292817) |
+| **Wood Mackenzie** | Data Associate: Data Center Intelligence (International Markets) | Gurugram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-associate-data-center-intelligence-international-markets-wood-mackenzie-gurugram-2283314) |
+| **Hdb Financial Services** | Branch In-Charge - ML | Gopalganj | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/branch-in-charge-ml-hdb-financial-services-gopalganj-2283247) |
+| **Ascendion** | Agent and Analytics Engineer | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/agent-and-analytics-engineer-ascendion-bengaluru-2231619) |
+| **Ascendion** | Data Engineer, Databricks | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-databricks-ascendion-bengaluru-2231618) |
+| **Ascendion** | Data Modeler | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-modeler-ascendion-bengaluru-2231616) |
+| **Kotak Mahindra Bank** | Data Scientist 2_Digital Banking Kotak 811_0434__1077862 | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-scientist-2-digital-banking-kotak-811-0434-1077862-kotak-mahindra-bank-karnataka-2229256) |
+| **Amazon** | AI Benchmarking Spec. -Spanish | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-benchmarking-spec-spanish-amazon-bengaluru-2227835) |
+| **Amazon** | Applied Scientist I, Prime Video Experiences Technology | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/applied-scientist-i-prime-video-experiences-technology-amazon-bengaluru-2227670) |
+| **Vodafone (VOIS)** | Machine Learning Engineer - Generative AI & Agentic AI | Pune | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/machine-learning-engineer-generative-ai-and-agentic-ai-vodafone-vois-pune-2177922) |
+| **Ford Motor Company** | Product Analyst | Chennai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/product-analyst-ford-motor-company-chennai-2246407) |
+| **Citi** | Cash and Trade Proc Analyst | Mumbai, Chennai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/cash-and-trade-proc-analyst-match-me-resume-match-citi-mumbai-2230624) |
+| **EXL** | Data Analyst | Gurugram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-analyst-exl-gurugram-2211238) |
+| **Gainwell Technologies** | Data Science AI Engineer, Advisor | Remote | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/data-science-ai-engineer-advisor-gainwell-technologies-bengaluru-2211344) |
+| **Version 1** | AI CoE Engineer | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/ai-coe-engineer-version-1-bengaluru-2305939) |
+| **Dhl Group** | BI & Data Engineer (Frontend & Backend) | Chennai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/bi-and-data-engineer-frontend-and-backend-dhl-group-chennai-2295133) |
+| **Dhl Group** | Data Engineer & Analyst – Data Pipelines & Analytics (Backend) | Chennai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/data-engineer-and-analyst-data-pipelines-and-analytics-backend-dhl-group-chennai-2295131) |
+| **Hdb Financial Services** | Operations Executive - ML | Khagaria | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/operations-executive-ml-hdb-financial-services-khagaria-2283265) |
 | **Efds** | Product Analyst | Chennai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/product-analyst-efds-chennai-1995938) |
+| **Agivant** | Data Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/data-engineer-agivant-pune-2270175) |
+| **Brace infotech** | Azure Data Engineer - ADF | Secunderabad | ₹15 L–₹16 L a year | Dec 18 | [Apply →](https://tivrin.com/jobs/azure-data-engineer-adf-brace-infotech-secunderabad-2668411) |
+| **LTM** | Snowflake admin | Secunderabad | ₹12 L–₹20.5 L a year | Dec 18 | [Apply →](https://tivrin.com/jobs/snowflake-admin-ltm-secunderabad-2668372) |
+| **Deloitte India** | Consultant \| Power BI \| Delhi \| Engineering \| Data Modernization & Migration | Delhi | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/consultant-power-bi-delhi-engineering-data-modernization-and-migration-deloitte-india-delhi-2303179) |
+| **United Airlines** | Analyst - Data Analytics | Gurugram | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/analyst-data-analytics-united-airlines-gurugram-2281726) |
+| **Newton School** | Analytics Intern | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/analytics-intern-newton-school-bengaluru-2667478) |
+| **Spectrum Talent Management** | AI Engineer | Pune | ₹3.5 L–₹6.5 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/ai-engineer-spectrum-talent-management-pune-2667787) |
+| **LTM** | Test Data Analyst | Pune | ₹8 L–₹12 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/test-data-analyst-ltm-pune-2667589) |
+| **Sova Health** | Data Analyst | Gurugram | ₹3.5 L–₹4 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/data-analyst-sova-health-gurugram-2666997) |
+| **PricewaterhouseCoopers Service Delivery Center (Bangalore)** | TOT- AI Build Associate | Kolkata | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/tot-ai-build-associate-pricewaterhousecoopers-service-delivery-center-bangalore-kolkata-2650454) |
+| **axentriax by elevate labs** | AIML Intern | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/aiml-intern-axentriax-by-elevate-labs-bengaluru-2639386) |
+| **Citi** | ETL Engineer | Chennai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/etl-engineer-match-me-resume-match-citi-chennai-2230854) |
+| **Citi** | Data Quality Assurance -Risk and control | Mumbai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/data-quality-assurance-risk-and-control-match-me-resume-match-citi-mumbai-2230850) |
+| **foundrings** | AI Engineer | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/ai-engineer-foundrings-pune-2667791) |
+| **Cummins Talent Acquisition** | AI Engineer | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/ai-engineer-cummins-talent-acquisition-pune-2667788) |
 | **Cummins** | AI Engineer | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/ai-engineer-cummins-pune-1947963) |
+| **EXL** | Analyst | Gurugram | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/analyst-exl-gurugram-2211293) |
+| **Genpact** | AI Engineer 4A | Gurugram | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/ai-engineer-4a-genpact-gurugram-2665697) |
+| **Arohana Tech Solutions** | Python Backend Developer with Databricks | Bengaluru Rural | ₹30 L–₹35 L a year | Dec 16 | [Apply →](https://tivrin.com/jobs/python-backend-developer-with-databricks-arohana-tech-solutions-bengaluru-rural-2535863) |
+| **Deloitte Consulting India** | Generative AI Engineer | Secunderabad | ₹2.5 L–₹5 L a year | Dec 16 | [Apply →](https://tivrin.com/jobs/generative-ai-engineer-deloitte-consulting-india-secunderabad-2534724) |
+| **ING** | Staż z Lwem w w zespole Wsparcia Rachunkowości i Raportowania Finansowego | Punjab | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/sta-z-lwem-w-w-zespole-wsparcia-rachunkowo-ci-i-raportowania-finansowego-ing-punjab-2677461) |
+| **Bristol Myers Squibb** | As-Built Model Management Analyst | Secunderabad | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/as-built-model-management-analyst-bristol-myers-squibb-secunderabad-2668748) |
+| **Alignerr** | Climate Data Specialist | Mumbai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/climate-data-specialist-alignerr-mumbai-2668289) |
+| **Eversana** | Implementation Business Analyst | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/implementation-business-analyst-eversana-pune-2666724) |
+| **Tata Teleservices Career Portal** | Team Member - MIS & Analytics | Navi Mumbai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/team-member-mis-and-analytics-tata-teleservices-career-portal-navi-mumbai-2666268) |
+| **Genpact** | Analyst, Domain Analytics, S&M 5A | Mumbai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/analyst-domain-analytics-sandm-5a-genpact-mumbai-2665710) |
+| **RWS TrainAI** | AI Language Evaluators - Tamil (India) | Remote | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/ai-language-evaluators-tamil-india-rws-trainai-chennai-2280601) |
+| **infinite services** | Data Analyst | Remote | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/data-analyst-infinite-services-delhi-2667196) |
+| **Goldman Sachs** | GBM - Public Dept-Bengaluru-Associate-Quantitative Engineering | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/gbm-public-dept-bengaluru-associate-quantitative-engineering-goldman-sachs-bengaluru-2465728) |
+| **flickly** | Research Associate - Quantitative Research | Delhi (Hybrid) | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/research-associate-quantitative-research-flickly-delhi-2668563) |
+| **Accenture** | Measurement and Reporting Associate | Mumbai | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/measurement-and-reporting-associate-accenture-mumbai-2527221) |
+| **Eaton** | Engineer - Data Management | Puducherry | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/engineer-data-management-eaton-puducherry-2176911) |
 | **Efds** | Python / AI developer | India | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/python-ai-developer-efds-india-1991966) |
-| **ARM** | AI/ML Automation Engineer | Bengaluru (Hybrid) | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/ai-ml-automation-engineer-arm-bengaluru-1892325) |
-| **Eurofins** | Power BI Consultant (Power Apps and Automate) | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/power-bi-consultant-power-apps-and-automate-eurofins-bengaluru-1849690) |
-| **Turium** | Graduate Enterprise AI Consultant (IIT Graduates) | Hyderabad | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/graduate-enterprise-ai-consultant-iit-graduates-turium-hyderabad-1999463) |
-| **Turium** | Graduate LLM Engineer (IIT Graduates) | Hyderabad | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/graduate-llm-engineer-iit-graduates-turium-hyderabad-1999462) |
-| **Kotak Mahindra Bank** | Data Scientist 2_Digital Banking Kotak 811_0434__1058314 | Karnataka | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/data-scientist-2-digital-banking-kotak-811-0434-1058314-kotak-mahindra-bank-karnataka-1889377) |
-| **EXL** | Data Engineer | Gurugram | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/data-engineer-exl-gurugram-1888693) |
-| **Quest Global** | Data Engineer | Pune | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/data-engineer-quest-global-pune-1846239) |
-| **Muthoot Fincorp** | MIS CO-ORDINATOR | Tirupati, Telangana | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/mis-co-ordinator-muthoot-fincorp-tirupati-1887367) |
-| **EXL** | Business Analyst | Gurugram | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/business-analyst-exl-gurugram-1888689) |
-| **Quadeye** | 2027 Intern - Quant Researcher | Gurugram | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/2027-intern-quant-researcher-quadeye-gurugram-1670356) |
-| **UST** | Associate III - Data Engineering | Chennai +2 | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/associate-iii-data-engineering-ust-chennai-1947424) |
-| **Oraclelawglobal** | AI Engineer (Full-Time or Contract) | Tarana | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/ai-engineer-full-time-or-contract-oraclelawglobal-tarana-2051943) |
-| **Finova Capital** | Executive MIS | Kharar | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/executive-mis-finova-capital-kharar-2176769) |
-| **Muthoot Fincorp** | Business Analyst | Bengaluru | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/business-analyst-muthoot-fincorp-bengaluru-1888533) |
-| **HCLTech** | Business Analyst | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/business-analyst-hcltech-bengaluru-2017916) |
-| **Cogneesol** | Trainee Associate - Data Management | Mohali, Pune | ₹25k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/trainee-associate-data-management-cogneesol-mohali-1632626) |
-| **Papigen** | Azure Data Engineer – Informatica / ADF / Databricks | India | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/azure-data-engineer-informatica-adf-databricks-papigen-india-1990360) |
-| **Papigen** | Agentic AI Developer / Solution Engineer | Chennai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/agentic-ai-developer-solution-engineer-papigen-chennai-1990281) |
-| **Roshan Rajendrakumar Saraf Huf (Srs Solutions)** | Azure Data Engineer,Data Bricks ,Unity Catalog. | Bengaluru | ₹5 L–₹18.5 L a year | Dec 12 | [Apply →](https://tivrin.com/jobs/azure-data-engineer-data-bricks-unity-catalog-roshan-rajendrakumar-saraf-huf-srs-solutions-bengaluru-2211511) |
-| **Finova Capital** | Data Analyst-Kharar | Kharar | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/data-analyst-kharar-finova-capital-kharar-2176770) |
-| **Expand My Business** | Business Analyst | Gurugram | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/business-analyst-expand-my-business-gurugram-1992004) |
-| **Papigen** | Business Analyst (Level 1) | India | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/business-analyst-level-1-papigen-india-1990196) |
-| **Conservation Legacy** | Ecology Assistant (52 Weeks) - AmeriCorps | Uttarakhand | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/ecology-assistant-52-weeks-americorps-conservation-legacy-uttarakhand-1792888) |
-| **IQVIA** | Intern | Kochi | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/intern-iqvia-kochi-2185955) |
-| **Gameberry Labs** | Gen AI Designer - Intern | Bengaluru | ₹25k–₹30k a month | Dec 9 | [Apply →](https://tivrin.com/jobs/gen-ai-designer-intern-gameberry-labs-bengaluru-1587661) |
-| **MSD** | Associate Specialist, Process Data Enablement | Hyderabad (Hybrid) | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/associate-specialist-process-data-enablement-msd-hyderabad-1670458) |
-| **AIIMS New Delhi** | मनोचिकित्सा विभाग, एम्स में पद (प्रोजेक्ट रिसर्च साइंटिस्ट, ऩॉन मेडिकल)… | Delhi | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/advertisement-for-post-project-research-scientist-non-medical-at-dept-of-psychiatry-aiims-project-code-i-1945-aiims-new-delhi-delhi-1626335) |
-| **VMMC & Safdarjung Hospital** | Notice dated 12.12.2026 - Advertisement for the post of Project Research… | Delhi | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/notice-dated-12-12-2026-advertisement-for-the-post-of-project-research-scientist-iii-medical-on-contract-basis-in-sic-format-pdf-size-839-85-kb-language-english-vmmc-and-safdarjung-hospital-delhi-1623762) |
-| **IBM** | Data Engineer-Data Platforms-SnowFlake | Bengaluru (Hybrid) | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/data-engineer-data-platforms-snowflake-ibm-bengaluru-1677242) |
-| **10decoders** | Junior AI Engineer (Fresher) | Madurai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/junior-ai-engineer-fresher-10decoders-madurai-1628450) |
-| **New Vision** | AI QA Intern | Pune | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/ai-qa-intern-new-vision-pune-1554492) |
-| **Emcm** | India Junior Analyst, Process | Indore | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/india-junior-analyst-process-emcm-indore-1642785) |
-| **Emcm** | Oct'26: Cash Apps - India Junior Analyst, Process | Gurugram | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/oct-26-cash-apps-india-junior-analyst-process-emcm-gurugram-1642784) |
-| **Intellipaat** | BDT-Freshers | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/bdt-freshers-intellipaat-bengaluru-2210989) |
-| **Kotak Mahindra Bank** | Data Scientist_KMPL Support Services-Analytics_Mumbai | Mumbai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/data-scientist-kmpl-support-services-analytics-mumbai-kotak-mahindra-bank-mumbai-1548717) |
-| **Genpact** | Consultant, EPM 4A | Pune | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/consultant-epm-4a-genpact-pune-1674267) |
-| **Hdb Financial Services** | Branch In-Charge - ML | Araria +4 more | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/branch-in-charge-ml-hdb-financial-services-araria-1585806) |
-| **Databricks** | Evergreen - AI Engineer, AI FDE | Mumbai, Karnataka | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/evergreen-ai-engineer-ai-fde-databricks-mumbai-1637845) |
-| **Infosys** | Gen Ai Engineer | Kolkata | ₹2.5 L–₹4.5 L a year | Dec 10 | [Apply →](https://tivrin.com/jobs/gen-ai-engineer-infosys-kolkata-2208290) |
-| **Cognizant** | Generative AI Engineer | Secunderabad | ₹2 L–₹5 L a year | Dec 9 | [Apply →](https://tivrin.com/jobs/generative-ai-engineer-cognizant-secunderabad-2092773) |
-| **Oracle** | Business Analyst 1-Ops | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/business-analyst-1-ops-oracle-bengaluru-1631871) |
-| **Kotak Mahindra Bank** | MIS - Co-ordinator_Working Capital-MIS - KMBL_Mumbai | Mumbai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/mis-co-ordinator-working-capital-mis-kmbl-mumbai-kotak-mahindra-bank-mumbai-1548733) |
-| **Powerstatic Solutions** | Factory Data Analyst | Sanand | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/factory-data-analyst-powerstatic-solutions-sanand-2151977) |
-| **Genpact** | Business Analyst - Enterprise Programs 4B | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/business-analyst-enterprise-programs-4b-genpact-bengaluru-1674526) |
-| **EXL** | Analyst | Kochi | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/analyst-exl-kochi-1456805) |
-| **PayPal** | Analyst | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/analyst-paypal-bengaluru-1670108) |
-| **optimas robotics** | Data Analyst | Delhi | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/data-analyst-optimas-robotics-delhi-2185625) |
-| **Hitachi Vantara** | IT Technical Analyst - AI | Pune | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/it-technical-analyst-ai-hitachi-vantara-pune-2121264) |
-| **Equitas Small Finance Bank** | MIS Officer | Chennai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/mis-officer-equitas-small-finance-bank-chennai-1637417) |
-| **eClerx** | Analyst | Mumbai | ₹18k a month | Dec 9 | [Apply →](https://tivrin.com/jobs/analyst-eclerx-mumbai-964004) |
-| **Weekday AI** | Computational Bioscience Expert | Remote | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/computational-bioscience-expert-weekday-ai-india-1542203) |
-| **Weekday AI** | AI Trainer (ML Engineering) | Remote | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/ai-trainer-ml-engineering-weekday-ai-india-1542143) |
+| **Yash Technologies** | Data Engineer - Palantir Job | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/data-engineer-palantir-job-yash-technologies-bengaluru-2292855) |
+| **PayPal** | Data Scientist | Bengaluru, Chennai (Hybrid) | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/data-scientist-paypal-bengaluru-2687396) |
 
 <p align="right"><a href="#india-fresher-off-campus--internship-jobs-2026">↑ Back to top</a></p>
 
@@ -221,66 +221,66 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Stipend | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **GoKwik** | Intern - Performance Marketing | Gurugram | ₹20k–₹25k a month | Dec 21 | [Apply →](https://tivrin.com/jobs/intern-performance-marketing-gokwik-gurugram-2187223) |
+| **Mondelez International** | Project Intern, MDS | Remote | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/project-intern-mds-mondelez-international-mumbai-2220075) |
+| **Marriott International** | University Intern | Jaipur | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/university-intern-marriott-international-jaipur-2191224) |
+| **RTX** | Intern | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/intern-rtx-bengaluru-2206920) |
+| **WEQ Technologies** | Job Title: IT Business Development Executive – Intern | Goregaon | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/job-title-it-business-development-executive-intern-weq-technologies-goregaon-2303752) |
+| **Micron Technology** | Automation Intern/Engineer | Gujarat | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/automation-intern-engineer-micron-technology-gujarat-2226626) |
+| **Marriott International** | Project Pranita - Intern | Chandigarh | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/project-pranita-intern-marriott-international-chandigarh-2191292) |
+| **insiderOne AI** | Founders Office Intern | Mumbai | ₹35k–₹50k a month | Dec 19 | [Apply →](https://tivrin.com/jobs/founders-office-intern-insiderone-ai-mumbai-2666483) |
+| **Worley** | Trainee Piping Designer | Pune | ₹15k a month | Dec 19 | [Apply →](https://tivrin.com/jobs/trainee-piping-designer-worley-pune-2185643) |
+| **Worley** | Trainee Mechanical Designer | Kolkata | ₹15k a month | Dec 19 | [Apply →](https://tivrin.com/jobs/trainee-mechanical-designer-worley-kolkata-2185598) |
+| **District Administration Cuddalore** | Engagement as Interns / Naturalists for biodiversity survey Cuddalore… | Cuddalore | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/engagement-as-interns-naturalists-for-biodiversity-survey-cuddalore-forest-division-district-administration-cuddalore-cuddalore-2238002) |
+| **Federal Express Corporation AMEA** | M0010 Intern Professional | Mumbai | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/m0010-intern-professional-federal-express-corporation-amea-mumbai-2668246) |
+| **Fitsol** | Intern | Gurugram | ₹10k–₹15k a month | Dec 18 | [Apply →](https://tivrin.com/jobs/intern-fitsol-gurugram-2288368) |
+| **Paytm** | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/intern-business-growth-broking-paytm-money-paytm-mumbai-2203819) |
+| **praxora** | Insurance Intern | India | ₹10k–₹20k a month | Dec 16 | [Apply →](https://tivrin.com/jobs/insurance-intern-praxora-india-2535486) |
+| **praxora** | Finance Intern | India | ₹10k–₹20k a month | Dec 16 | [Apply →](https://tivrin.com/jobs/finance-intern-praxora-india-2535440) |
+| **d y p jain and co. llp chartered accountants** | Article Trainee | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/article-trainee-d-y-p-jain-and-co-llp-chartered-accountants-delhi-2668565) |
+| **sourabh shishodia & co.** | Article Trainee | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/article-trainee-sourabh-shishodia-and-co-delhi-2668564) |
+| **SoftSolvate** | Digital Marketing Internship in Delhi | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/digital-marketing-internship-in-delhi-softsolvate-delhi-2668545) |
+| **smarted innovations** | Campus Recruitment Internship | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/campus-recruitment-internship-smarted-innovations-bengaluru-2667383) |
+| **inspatia** | Architectural Intern | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/architectural-intern-inspatia-delhi-2667202) |
+| **digital nexon** | Meta Ads Intern | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/meta-ads-intern-digital-nexon-delhi-2667153) |
+| **rathh** | Growth Intern | Gurugram | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/growth-intern-rathh-gurugram-2667064) |
+| **nuar studios** | Architectural Intern | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/architectural-intern-nuar-studios-delhi-2667007) |
+| **annadata agritech solutions** | Founder's Office Intern | India | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-annadata-agritech-solutions-india-2666480) |
+| **heuronics** | Founder's Office Intern | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-heuronics-delhi-2666435) |
+| **halff time recreation** | Mechanical Engineering Internship in Nagpur | Nagpur | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/mechanical-engineering-internship-in-nagpur-halff-time-recreation-nagpur-2640980) |
+| **Armstrong Fluid Technology** | SCM Intern | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/scm-intern-armstrong-fluid-technology-bengaluru-2639397) |
+| **PWC** | Entry Level Careers - Intern - Specialist 3 - CS - G | Gurugram | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/entry-level-careers-intern-specialist-3-cs-g-pwc-gurugram-2638654) |
+| **Paytm Payments Services** | Intern - Legal - Noida | Noida | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/intern-legal-noida-paytm-payments-services-noida-2191000) |
+| **genera online** | Markering Intern - Founder's Office | Jaipur | ₹15k–₹25k a month | Dec 16 | [Apply →](https://tivrin.com/jobs/markering-intern-founder-s-office-genera-online-jaipur-2535903) |
+| **India Resources Trust** | Intern - Freight Electrification | Delhi | ₹25k a month | Dec 16 | [Apply →](https://tivrin.com/jobs/intern-freight-electrification-india-resources-trust-delhi-2434108) |
+| **Paytm Payments Services** | Onboarding/ BGV Intern - Noida | Noida | ₹9k a month | Dec 16 | [Apply →](https://tivrin.com/jobs/onboarding-bgv-intern-noida-paytm-payments-services-noida-2191213) |
+| **MVH** | Rotating Internship Programme (Summer 2027 in-take) | Delhi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/rotating-internship-programme-summer-2027-in-take-mvh-delhi-2579640) |
+| **nexora hr solution** | Human Resources (HR) Internship in Delhi, Gurgaon | Delhi | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/human-resources-hr-internship-in-delhi-gurgaon-nexora-hr-solution-delhi-2668524) |
+| **provera build tech** | Architectural Intern | Secunderabad | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/architectural-intern-provera-build-tech-secunderabad-2668406) |
+| **viral marketing trends** | Intern | Pune | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/intern-viral-marketing-trends-pune-2667648) |
+| **gravia** | Growth Intern | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/growth-intern-gravia-bengaluru-2667445) |
+| **Symbroj Media** | Editorial Intern | Delhi | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/editorial-intern-symbroj-media-delhi-2667140) |
+| **Honasa Consumer** | Copywriting Intern | Gurugram | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/copywriting-intern-honasa-consumer-gurugram-2666944) |
 | **Keka Technologies** | SEO Intern | Hyderabad | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/seo-intern-keka-technologies-hyderabad-1891760) |
-| **Constelli** | Embedded Intern | Hyderabad | ₹18k–₹25k a month | Dec 14 | [Apply →](https://tivrin.com/jobs/embedded-intern-constelli-hyderabad-1734570) |
-| **TechnipFMC** | Intern-Flexibles | Hyderabad | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/intern-flexibles-technipfmc-hyderabad-1845528) |
-| **PUMA** | Intern Accessories Design | Bengaluru | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/intern-accessories-design-puma-bengaluru-1894541) |
-| **PUMA** | Intern Sports Marketing | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/intern-sports-marketing-puma-bengaluru-1894537) |
-| **Testvox** | Admin & Marketing Intern | Perintalmanna | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/admin-and-marketing-intern-testvox-perintalmanna-1996024) |
-| **amber** | Intern - Catalog Management | Remote | ₹14k a month | Dec 12 | [Apply →](https://tivrin.com/jobs/intern-catalog-management-amber-maharashtra-1567509) |
-| **Quadeye** | 2027 Intern - Software Developer (Product) | Gurugram | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/2027-intern-software-developer-product-quadeye-gurugram-1670355) |
-| **improwise investment advisors** | Founder's Office - Intern | Delhi | ₹5k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-improwise-investment-advisors-delhi-2185346) |
-| **Aurassure** | Accounting Intern- Finance & Accounts | Bhubaneswar | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/accounting-intern-finance-and-accounts-aurassure-bhubaneswar-1992350) |
-| **Source.One** | Recovery Intern | Pune | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/recovery-intern-source-one-pune-1992497) |
-| **Cognyte** | Technical Intern | Gurugram | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/technical-intern-cognyte-gurugram-1633232) |
-| **Nutrabay** | Intern - Content | Gurugram | ₹15k–₹20k a month | Dec 12 | [Apply →](https://tivrin.com/jobs/intern-content-nutrabay-gurugram-1632661) |
-| **Nudge** | Product Operations Intern | Bengaluru | ₹15k–₹20k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/product-operations-intern-nudge-bengaluru-1734880) |
-| **AGRIM** | Supply Assortment Intern | Gurugram | ₹15k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/supply-assortment-intern-agrim-gurugram-1734807) |
-| **Accredian** | Talent Acquisition - Intern | Gurugram | ₹15k–₹18k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/talent-acquisition-intern-accredian-gurugram-1734714) |
-| **Bolt.Earth** | Intern - Marketing (Creative & Ad Research) | Bengaluru | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/intern-marketing-creative-and-ad-research-bolt-earth-bengaluru-1628532) |
-| **Unstop** | Digital Marketing Internship | Delhi | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/digital-marketing-internship-unstop-delhi-2185752) |
-| **Olyv** | HR Intern – Talent Acquisition | Bengaluru | ₹15k–₹18k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/hr-intern-talent-acquisition-jobs-at-olyv-bengaluru-1629281) |
-| **hypemitra** | Influencer Marketing Intern | Haridwar | ₹8k–₹15k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/influencer-marketing-intern-hypemitra-haridwar-2212218) |
-| **Marsh McLennan** | Intern - Actuarial | Gurugram (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/intern-actuarial-marsh-mclennan-gurugram-1438024) |
-| **Unstop** | Sales Internship | Nagpur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/sales-internship-unstop-nagpur-2214545) |
-| **fireblaze ai school** | HR Intern | Nagpur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/hr-intern-fireblaze-ai-school-nagpur-2214298) |
-| **creative insane** | Social Media Marketing Intern | Nagpur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/social-media-marketing-intern-creative-insane-nagpur-2214295) |
-| **growth nova ai** | Digutal marketing intern | Nagpur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/digutal-marketing-intern-growth-nova-ai-nagpur-2214191) |
-| **Jolly Healthcare** | Sales Intern | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/sales-intern-jolly-healthcare-jaipur-2213619) |
-| **apstia** | Digital Marketing Intern | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/digital-marketing-intern-apstia-jaipur-2213484) |
-| **mobyink innovation** | Social Media Marketing Intern | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/social-media-marketing-intern-mobyink-innovation-jaipur-2213348) |
-| **duck dodo marketing** | Business Development Intern-Comission based | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/business-development-intern-comission-based-duck-dodo-marketing-jaipur-2213031) |
-| **tech education world** | TEW Internship Program | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/tew-internship-program-tech-education-world-jaipur-2212612) |
-| **The Wellness Shoppe** | Human Resources (HR) Internship in Jaipur | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/human-resources-hr-internship-in-jaipur-the-wellness-shoppe-jaipur-2212611) |
-| **kasparro ai** | Growth & Outbound Intern | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/growth-and-outbound-intern-kasparro-ai-bengaluru-2211786) |
-| **Currenex State Street Trust Company** | Intern | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/intern-currenex-state-street-trust-company-bengaluru-2211512) |
-| **Feeding Trends** | Social Media Executive & Social Media Intern | Lucknow | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/social-media-executive-and-social-media-intern-feeding-trends-lucknow-2210131) |
-| **saxena legal associates** | Legal Intern Taxation | Lucknow | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/legal-intern-taxation-saxena-legal-associates-lucknow-2209688) |
-| **scale to unicorn** | Business Development Intern | Lucknow | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/business-development-intern-scale-to-unicorn-lucknow-2209570) |
-| **goyal steel tanks** | Human Resources Intern | Lucknow | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/human-resources-intern-goyal-steel-tanks-lucknow-2209569) |
-| **Alphae** | Digital Marketing Intern | Kolkata | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/digital-marketing-intern-alphae-co-kolkata-2208560) |
-| **Keka Technologies** | Sales Development Representative Intern | Hyderabad | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/sales-development-representative-intern-keka-technologies-hyderabad-1469936) |
-| **RE1055 GE Renewable Energy Technologies** | Sales Intern | Noida | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/sales-intern-re1055-ge-renewable-energy-technologies-noida-2133242) |
-| **uru farms** | Founders Office Intern | Secunderabad (Hybrid) | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/founders-office-intern-uru-farms-secunderabad-2185246) |
-| **Honeywell** | Intern (Bachelor's) Strat Plan | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/intern-bachelor-s-strat-plan-honeywell-bengaluru-1643128) |
-| **IKEA** | Intern | Hyderabad | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/view-job-intern-hyderabad-telangana-leadership-and-management-intern-ikea-hyderabad-1445656) |
-| **Digital Nest** | Digital Marketing Intern - Medigita | Hyderabad | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/digital-marketing-intern-medigita-digital-nest-hyderabad-1734077) |
-| **extra code software** | Business Development Executive Intern | Remote | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/business-development-executive-intern-extra-code-software-lucknow-2210095) |
-| **New Vision** | AI & Python QA Intern | Pune | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/ai-and-python-qa-intern-new-vision-pune-1554495) |
-| **IIT Bombay** | Circular for ASC Software Developer Intern | Mumbai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/circular-for-asc-software-developer-intern-iit-bombay-mumbai-1624435) |
-| **SLB** | Student Intern | Pune | See listing | Dec 10 | [Apply →](https://tivrin.com/jobs/student-intern-slb-pune-1669483) |
-| **dpns & co** | Audit Intern | Pimpri | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/audit-intern-dpns-and-co-pimpri-2198773) |
-| **Weekday AI** | Finance Intern | Mumbai | ₹10k–₹15k a month | Dec 9 | [Apply →](https://tivrin.com/jobs/finance-intern-weekday-ai-mumbai-1542251) |
-| **perleybrook labs** | Accounts Intern | Kochi | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/accounts-intern-perleybrook-labs-kochi-2197900) |
-| **Reliance Jio** | Jio Home Service Intern | Firozpur | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/jio-home-service-intern-reliance-jio-firozpur-1730808) |
-| **Reliance Jio** | Jio Digital Repair Intern | Brahmapur +19 more | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/jio-digital-repair-intern-reliance-jio-brahmapur-1730800) |
-| **WOGOM** | Intern | Ahmedabad +2 | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/intern-wogom-ahmedabad-1629575) |
-| **pancha koshas** | Student Intern | Rishikesh | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/student-intern-pancha-koshas-rishikesh-2214005) |
-| **mky global forwarding** | Human Resources Intern | Jaipur | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/human-resources-intern-mky-global-forwarding-jaipur-2213344) |
-| **Newton School** | Growth Intern | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/growth-intern-newton-school-bengaluru-2211500) |
-| **Newton School** | Product/Growth Intern | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/product-growth-intern-newton-school-bengaluru-2211499) |
-| **abhyasx** | Founder's Office Intern Growth & Strategy | Bengaluru | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-growth-and-strategy-abhyasx-bengaluru-2210887) |
-| **api dots** | Marketing Intern | India | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/marketing-intern-api-dots-india-2210230) |
+| **Snitch** | Category Intern – Long Tail | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/category-intern-long-tail-snitch-bengaluru-2206429) |
+| **acmegrade** | BDA Intern | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/bda-intern-acmegrade-bengaluru-2639390) |
+| **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu -… | Remote | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/intern-talent-acquisition-remote-malayalam-tamil-kannada-telugu-fluent-paytm-bengaluru-2203820) |
+| **financial express (india)** | Delegate Relation Intern | Delhi | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/delegate-relation-intern-financial-express-india-delhi-2667148) |
+| **Dr Reddy's Laboratories** | design intern | Hyderabad | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/design-intern-dr-reddy-s-laboratories-hyderabad-2304538) |
+| **Ultraviolette Carrers** | Intern Sourcing | Bengaluru | See listing | Dec 17 | [Apply →](https://tivrin.com/jobs/intern-sourcing-ultraviolette-carrers-bengaluru-2246278) |
+| **vscape architects** | Architectural Intern | Pune | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/architectural-intern-vscape-architects-pune-2667619) |
+| **Training Basket** | Web Developer Intern | Delhi | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/web-developer-intern-training-basket-delhi-2459486) |
+| **Icore Software Technologies** | SEO Intern | Coimbatore | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/seo-intern-icore-software-technologies-coimbatore-2536723) |
+| **revti digital** | Graphic Design Intern | Jaipur | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/graphic-design-intern-revti-digital-jaipur-2536267) |
+| **kents coffee** | Founder's Office - Intern (On-Site Only) | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-on-site-only-kents-coffee-bengaluru-2535591) |
+| **zodyo** | Founder's Office Intern | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/founder-s-office-intern-zodyo-bengaluru-2535547) |
+| **DesignBoxed** | Social Media Intern Punjabi | India | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/social-media-intern-punjabi-designboxed-india-2535490) |
+| **apokos rehabilitation** | Intern BDE | Secunderabad | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/intern-bde-apokos-rehabilitation-secunderabad-2534667) |
+| **Thrillark** | Marketplace Operations Intern | Kochi | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/marketplace-operations-intern-thrillark-kochi-2534242) |
+| **infolitz software** | Quality Assurance Intern | Kochi | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/quality-assurance-intern-infolitz-software-kochi-2533956) |
+| **Physicswallah** | Business Trainee | Nagpur | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/business-trainee-physicswallah-nagpur-2640977) |
+| **Bahwan CyberTek** | TIBCO Developer (Intern to FTE) | Chennai | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/tibco-developer-intern-to-fte-bahwan-cybertek-chennai-2232336) |
+| **Hewlett Packard Enterprise Software** | Intern | Bengaluru | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/intern-hewlett-packard-enterprise-software-bengaluru-2535731) |
 
 <p align="right"><a href="#india-fresher-off-campus--internship-jobs-2026">↑ Back to top</a></p>
 
@@ -292,61 +292,61 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Stipend | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Dhl Group** | Associate Finance Analyst - OTC | Chennai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/associate-finance-analyst-otc-dhl-group-chennai-2304263) |
+| **Hdb Financial Services** | Collection Associate - TW | Motihari | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/collection-associate-tw-hdb-financial-services-motihari-2283250) |
+| **Hdb Financial Services** | Collection Associate - CE | Jaipur | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/collection-associate-ce-hdb-financial-services-jaipur-2283243) |
+| **IQ-EQ** | Associate Executive- Fund Accounting | Mumbai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/associate-executive-fund-accounting-iq-eq-mumbai-2292832) |
+| **Colliers** | Associate \| Advisory Services (Real Estate Consulting) | Ahmedabad | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/associate-advisory-services-real-estate-consulting-colliers-ahmedabad-2215245) |
+| **IDFC FIRST Bank** | Associate Manager-Acquisition (CASA) | Fatehnagar | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/associate-manager-acquisition-casa-idfc-first-bank-fatehnagar-2248571) |
+| **IDFC FIRST Bank** | Associate Relationship Manager - Affordable HL | Ahmedabad | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/associate-relationship-manager-affordable-hl-idfc-first-bank-ahmedabad-2248235) |
+| **Swiss Re** | Apprentice | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/apprentice-swiss-re-bengaluru-2201623) |
+| **Avnet** | M4 PA27CANRQ1105 | Navi Mumbai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/m4-pa27canrq1105-avnet-navi-mumbai-2295453) |
+| **Citi** | KYC Operations Analyst 1 | Pune | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/kyc-operations-analyst-1-match-me-resume-match-citi-pune-2230771) |
+| **Kotak Mahindra Bank** | HO BIU Financials_HO & SUPPORT_0818__1000570 | Mumbai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/ho-biu-financials-ho-and-support-0818-1000570-kotak-mahindra-bank-mumbai-2229304) |
+| **Kotak Mahindra Bank** | Investment Specialist-Affluent_AFFLUENT_0465__1009312 | Karnataka | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/investment-specialist-affluent-affluent-0465-1009312-kotak-mahindra-bank-karnataka-2229303) |
+| **Kotak Mahindra Bank** | Investment Specialist-Branch Banking_BRANCH BANKING_0465__1010915 | Karnataka | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/investment-specialist-branch-banking-branch-banking-0465-1010915-kotak-mahindra-bank-karnataka-2229302) |
+| **Masters India** | Accounts Executive | Noida | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/accounts-executive-masters-india-noida-2292334) |
+| **Colliers** | Workplace Advisory \| Occupier Services \| India | Gurugram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/workplace-advisory-occupier-services-india-colliers-gurugram-2215244) |
+| **L'Oreal** | Consumer Insights & Evaluation Specialist | Mumbai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/consumer-insights-and-evaluation-specialist-l-oreal-mumbai-2204630) |
+| **IDFC FIRST Bank** | Associate Manager-Acquisition (Household) | Ghaziabad, Agra | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/associate-manager-acquisition-household-idfc-first-bank-ghaziabad-2248560) |
+| **Myntra** | Lead Associate - Business Finance | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/lead-associate-business-finance-myntra-bengaluru-2216646) |
+| **EXL** | Assistant Manager | Noida | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/assistant-manager-exl-noida-2211273) |
+| **IEEE** | IIP Project Finance Associate | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/iip-project-finance-associate-ieee-bengaluru-2240684) |
+| **RPG Group (CEAT, KEC, RPG companies)** | Associate - Taxation | India | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/associate-taxation-rpg-group-ceat-kec-rpg-companies-india-2298255) |
+| **Vodafone (VOIS)** | Network Consultant-Assistant Manager-Pune | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/network-consultant-assistant-manager-pune-vodafone-vois-pune-2177924) |
+| **Evolute Fintech Innovations** | Co-ordinator-Service | Vasai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/co-ordinator-service-evolute-fintech-innovations-vasai-2238868) |
+| **Dr Reddy's Laboratories** | PV Specialist (PV QA Audit) | Hyderabad | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/pv-specialist-pv-qa-audit-dr-reddy-s-laboratories-hyderabad-2304531) |
+| **Sopra Steria** | Oracle Finance Functional Consultant | Noida | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/oracle-finance-functional-consultant-sopra-steria-noida-2303931) |
+| **Orange Business** | Pro Practice & Bus Sup Analyst | Mumbai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/pro-practice-and-bus-sup-analyst-orange-business-mumbai-2290031) |
+| **Hexaware Technologies** | Finance and Accounting Procure To Pay Team Member-BPS | India | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/finance-and-accounting-procure-to-pay-team-member-bps-hexaware-technologies-india-2280178) |
+| **RTX** | Financial Analyst | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/financial-analyst-rtx-bengaluru-2237861) |
+| **Alstom** | Analyst - Project Controlling | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/analyst-project-controlling-alstom-bengaluru-2218884) |
+| **SBI Card** | Executive - VKYC, Support | Gurugram | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/executive-vkyc-support-sbi-card-gurugram-2205002) |
+| **ExxonMobil** | Cost & Schedule Advisor | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/cost-and-schedule-advisor-exxonmobil-bengaluru-2285438) |
+| **Licious** | Central PO Executive | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/central-po-executive-licious-bengaluru-2228794) |
+| **BP Services** | Orthopaedics Consultant | Roorkee | Up to ₹2 L a year | Dec 19 | [Apply →](https://tivrin.com/jobs/orthopaedics-consultant-bp-services-roorkee-2641263) |
+| **Mastercard** | Specialist Product Management | Gurugram | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/specialist-product-management-mastercard-gurugram-2283332) |
+| **Emerson** | Salesforce Lifecycle Services Product Owner | Mohali | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/salesforce-lifecycle-services-product-owner-emerson-chandigarh-2238894) |
+| **ISHIR** | Accounts Receivable (AR) Executive- US Night Shift | Remote | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/accounts-receivable-ar-executive-us-night-shift-ishir-india-2204969) |
+| **Boston Consulting Group** | Global Finance Associate - Travel & Expense - Japanese | Gurugram | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/global-finance-associate-travel-and-expense-japanese-boston-consulting-group-gurugram-2666326) |
+| **Finace Infosolution** | Junior Accountant | Mumbai | ₹2 L–₹3.5 L a year | Dec 17 | [Apply →](https://tivrin.com/jobs/junior-accountant-finace-infosolution-mumbai-2668199) |
+| **Morgan Stanley** | Business Risk Regulations, US Banks, Analyst, Wealth Management | Mumbai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/business-risk-regulations-us-banks-analyst-wealth-management-morgan-stanley-mumbai-2228345) |
+| **EXL** | Executive | Noida | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/executive-exl-noida-2211268) |
+| **GoCardless** | Transaction Monitoring Specialist I | Riga | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/transaction-monitoring-specialist-i-gocardless-riga-2306361) |
+| **Air Arabia** | Trade Support Agent (Pune, India) | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/trade-support-agent-pune-india-air-arabia-pune-2304923) |
+| **Sun Pharma** | FP&A - Analyst | Mumbai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/fpanda-analyst-sun-pharma-mumbai-2233060) |
+| **Hero MotoCorp** | SME SAP FICO FUNCTIONAL | Gurugram | See listing | Dec 20 | [Apply →](https://tivrin.com/jobs/sme-sap-fico-functional-hero-motocorp-gurugram-2228694) |
 | **MAX Security Solutions** | Junior Geo Political Risk Analyst | Remote | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/junior-geo-political-risk-analyst-max-security-solutions-india-1992898) |
-| **Hilton** | Finance Associate | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/finance-associate-hilton-bengaluru-1947851) |
-| **IKEA** | Product Owner | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/view-job-product-owner-bengaluru-karnataka-it-and-digital-solutions-full-time-ikea-bengaluru-1843660) |
-| **Max Life Insurance** | Relationship Associate - Bancassurance | Vellore, Haryana | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/relationship-associate-bancassurance-max-life-insurance-vellore-1799262) |
-| **HDFC ERGO General Insurance** | Associate | Kolhapur | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/associate-hdfc-ergo-general-insurance-kolhapur-1850624) |
-| **Godesi Mandi** | Industrial Trainee (Finance & Accounts) | Bengaluru, Maharashtra | ₹27k–₹28k a month | Dec 13 | [Apply →](https://tivrin.com/jobs/industrial-trainee-finance-and-accounts-godesi-mandi-bengaluru-1627497) |
-| **PUMA** | Intern - Strategy & Insights | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/intern-strategy-and-insights-puma-bengaluru-1894536) |
-| **EXL** | Executive | Noida | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/executive-exl-noida-1888698) |
-| **German American Bank** | Fraud Investigator | Jaspur | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/fraud-investigator-german-american-bank-jaspur-1840485) |
-| **Moove** | Recovery Executive - Off Roll (Four Wheeler) | Mumbai | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/recovery-executive-off-roll-four-wheeler-moove-mumbai-1891374) |
-| **Muthoot Fincorp** | Collection Executive | Jaipur | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/collection-executive-muthoot-fincorp-jaipur-1887420) |
-| **Muthoot Fincorp** | Officer - Forex | Kalaburagi +2 | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/officer-forex-muthoot-fincorp-kalaburagi-1887390) |
-| **2coms** | Relationship Officer \|\| Kolkata | Kolkata | ₹3 L–₹5 L a year | Dec 14 | [Apply →](https://tivrin.com/jobs/relationship-officer-kolkata-2coms-kolkata-1733644) |
-| **Marriott International** | Assistant Manager Finance | Agra | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/assistant-manager-finance-marriott-international-agra-1841239) |
-| **Genpact** | Associate - Insurance - P&C Underwriting 5A | Noida | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/associate-insurance-pandc-underwriting-5a-genpact-noida-1674253) |
-| **Marriott International** | Finance Executive | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/finance-executive-marriott-international-bengaluru-1840903) |
-| **Flight Centre Travel Group** | Lending Advisor | Wellington | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/lending-advisor-flight-centre-travel-group-wellington-2152979) |
-| **Expleo** | SME -Trade Finance for Banking Projects | Chennai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/sme-trade-finance-for-banking-projects-expleo-chennai-1947894) |
-| **blinkdigital** | Finance Executive | Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/finance-executive-blinkdigital-mumbai-1996078) |
-| **State Street** | Middle Office - Officer | Hyderabad | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/middle-office-officer-state-street-hyderabad-1797953) |
-| **Daimler Truck** | Global Tax Specialist | Chennai | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/global-tax-specialist-daimler-truck-chennai-1992495) |
-| **Amantya Technologies** | Resource Management Executive | Gurugram | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/resource-management-executive-amantya-technologies-gurugram-1992355) |
-| **systemsGo** | AV Consultant | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/av-consultant-systemsgo-bengaluru-1999359) |
-| **Texas Instruments** | Program Management Engineer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/program-management-engineer-texas-instruments-bengaluru-1947950) |
-| **HCLTech** | Administrator - Program & Project Management | Vijayawada | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/administrator-program-and-project-management-hcltech-vijayawada-2003625) |
-| **Genpact** | Associate - Insurance - P&C Claims 5A | Noida | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/associate-insurance-pandc-claims-5a-genpact-noida-1674257) |
-| **Cogneesol** | F&A trainee Batch 2(April) | Mohali | ₹21k–₹25k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/fanda-trainee-batch-2-april-cogneesol-mohali-1632627) |
-| **Fortis Career** | Associate Consultant Liver Transplant | India | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/associate-consultant-liver-transplant-fortis-career-india-1671764) |
-| **Cadila Pharmaceuticals** | Research Associate | Dholka | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/research-associate-cadila-pharmaceuticals-dholka-1644983) |
-| **Iaamcp** | Customer Relationship Officer\| Kannur | Kannur | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/customer-relationship-officer-kannur-iaamcp-kannur-1839881) |
-| **Iaamcp** | Customer Relationship Officer\| Paravada | Paravada | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/customer-relationship-officer-paravada-iaamcp-paravada-1799448) |
-| **Iaamcp** | Gold Loan Officer\| Ramanagara | Ramanagara | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/gold-loan-officer-ramanagara-iaamcp-ramanagara-1799446) |
-| **Marriott International** | Assistant Financial Controller | Delhi | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/assistant-financial-controller-marriott-international-delhi-1841243) |
-| **Altraize** | Finance Executive -Capex | Bengaluru +2 | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/finance-executive-capex-altraize-bengaluru-1990375) |
-| **Fortis Career** | Technician Blood Bank | Mumbai | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/technician-blood-bank-fortis-career-mumbai-1671755) |
-| **Equitas Small Finance Bank** | Branch Receivable Officer | Mayiladuthurai, Cuddalore | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/branch-receivable-officer-equitas-small-finance-bank-mayiladuthurai-1637369) |
-| **Finova Capital** | Accounts Executive | India | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/accounts-executive-finova-capital-india-1990395) |
-| **Expand My Business** | Digital Consultant | Gurugram | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/digital-consultant-expand-my-business-gurugram-1991993) |
-| **IDFC FIRST Bank** | Associate Manager-Acquisition (Household) | Chennai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/associate-manager-acquisition-household-idfc-first-bank-chennai-1579453) |
-| **C3 India Delivery Centre** | Tax Processing Associate 1 | Hyderabad | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/tax-processing-associate-1-c3-india-delivery-centre-hyderabad-1640586) |
-| **Softtek** | Prod Func Cons SAP Finance & Control Ma | India (Hybrid) | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/prod-func-cons-sap-finance-and-control-ma-softtek-india-1669585) |
-| **Northern Arc** | Northern Arc Capital - Risk Analyst | Chennai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/northern-arc-capital-risk-analyst-northern-arc-chennai-2185133) |
-| **IHCL (Taj Hotels)** | Finance Assistant | Kolkata | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/finance-assistant-ihcl-taj-hotels-india-1633711) |
-| **finowings** | Crypto Algo Trading Specialist | Lucknow | ₹25k–₹45k a month | Dec 12 | [Apply →](https://tivrin.com/jobs/crypto-algo-trading-specialist-finowings-lucknow-2210133) |
-| **moon exchange** | KYC Executive | Lucknow | Up to ₹6 L a year | Dec 12 | [Apply →](https://tivrin.com/jobs/kyc-executive-moon-exchange-lucknow-2209437) |
-| **Syneos Health** | Accounts Receivable Coord I | Gurugram | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/accounts-receivable-coord-i-syneos-health-gurugram-1641538) |
-| **Equitas Small Finance Bank** | Branch Receivable Officer - X | Mayiladuthurai +1 | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/branch-receivable-officer-x-equitas-small-finance-bank-mayiladuthurai-1637375) |
-| **GAIL (India)** | ENGAGEMENT OF MEDICAL CONSULTANTS ON TEMPORARY TENURE BASIS | India | See listing | Dec 13 | [Apply →](https://tivrin.com/jobs/engagement-of-medical-consultants-on-temporary-tenure-basis-gail-india-india-1626524) |
-| **Fortis Career** | Consultant Endocrinology | Chennai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/consultant-endocrinology-fortis-career-chennai-1671763) |
-| **Troikaa Group** | SPEKTRA - BE/BM-CALCUTTA NORTH 3 | Kolkata, Ahmedabad | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/spektra-be-bm-calcutta-north-3-troikaa-group-kolkata-1630326) |
-| **TIAA** | Analyst - Legal Entity Controllership (LEC) - IN | Mumbai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/analyst-legal-entity-controllership-lec-in-tiaa-mumbai-1627066) |
-| **Utkarsh Small Finance Bank** | Relationship Officer (Sales - HL) | Jaipur | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/relationship-officer-sales-hl-utkarsh-small-finance-bank-jaipur-2213467) |
-| **IDFC FIRST Bank** | Teller | Mumbai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/teller-idfc-first-bank-mumbai-1579294) |
-| **one bcg - one business consulting group** | Financial Analyst - Indian Accounting - Mohali | Chandigarh | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/financial-analyst-indian-accounting-mohali-one-bcg-one-business-consulting-group-chandigarh-2210603) |
-| **JLL** | Soft Service Executive | India | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/soft-service-executive-jll-india-2210214) |
+| **Sun Pharma** | Accounts Payable - Vendor Master Data (VMD) Analyst | India | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/accounts-payable-vendor-master-data-vmd-analyst-sun-pharma-mumbai-2233156) |
+| **Sun Pharma** | Record To Report - Analyst | India | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/record-to-report-analyst-sun-pharma-mumbai-2233132) |
+| **Emerson** | Strategic Planner | Mumbai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/strategic-planner-emerson-mumbai-2238895) |
+| **Narayana Health** | Visiting Consultant | Gurugram | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/visiting-consultant-narayana-health-gurugram-2297960) |
+| **Thermo Fisher Scientific** | Project Coordinator | Ahmedabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/project-coordinator-thermo-fisher-scientific-ahmedabad-2289467) |
+| **JuicyScore** | Risk Associate | India | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/risk-associate-juicyscore-india-2666491) |
+| **HSBC** | CA Industrial Trainee (12 Months) | Gurugram | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/ca-industrial-trainee-12-months-hsbc-gurugram-2177484) |
+| **Conduent** | Accounting Services Associate IV | Kochi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/accounting-services-associate-iv-conduent-kochi-2668831) |
+| **Conduent** | Accounting Services Associate III | Kochi | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/accounting-services-associate-iii-conduent-kochi-2668827) |
+| **hr yaar** | Junior Accountant | Mumbai | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/junior-accountant-hr-yaar-mumbai-2668151) |
 
 <p align="right"><a href="#india-fresher-off-campus--internship-jobs-2026">↑ Back to top</a></p>
 
@@ -358,56 +358,56 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 | Company | Role | Location | Pay / Stipend | Posted | Apply |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| **Fitsol** | Executive - Operations | Rajkot, Mohali, Hoshiarpur +9 more | ₹20k–₹30k a month | Dec 23 | [Apply →](https://tivrin.com/jobs/executive-operations-fitsol-rajkot-2288366) |
+| **Marriott International** | Assistant Manager - Purchase | Delhi | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/assistant-manager-purchase-marriott-international-delhi-2191216) |
 | **Vashi Integrated** | Associate | Hyderabad | ₹1.8 L–₹2.4 L a year | Dec 21 | [Apply →](https://tivrin.com/jobs/associate-vashi-integrated-hyderabad-1990195) |
-| **Eaton** | Engineer - Mechanical (Cost Out) | Pune | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/engineer-mechanical-cost-out-eaton-pune-2176792) |
+| **NielsenIQ** | Apprentice - Data Operations Analyst | Vadodara | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/apprentice-data-operations-analyst-nielseniq-vadodara-2297620) |
+| **Worley** | Trainee Instrumentation Designer | Bengaluru | ₹15k a month | Dec 19 | [Apply →](https://tivrin.com/jobs/trainee-instrumentation-designer-worley-bengaluru-2185538) |
+| **Dr Reddy's Laboratories** | Team Member - Process Engineering MSAT | Visakhapatnam | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/team-member-process-engineering-msat-dr-reddy-s-laboratories-visakhapatnam-2304656) |
+| **Dr Reddy's Laboratories** | Team Member - Manufacturing (Compression Operator) | India | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/team-member-manufacturing-compression-operator-dr-reddy-s-laboratories-india-2304590) |
+| **Ford Motor Company** | Site STA | Chennai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/site-sta-ford-motor-company-chennai-2246405) |
+| **Micron Technology** | Test Equipment Engineer | Gujarat | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/test-equipment-engineer-micron-technology-gujarat-2226558) |
+| **Mace** | MEP Project Engineer - Mechanical & HVAC | Mumbai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/mep-project-engineer-mechanical-and-hvac-mace-mumbai-2284512) |
+| **Mace** | MEP Project Engineer (Electrical) | Mumbai | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/mep-project-engineer-electrical-mace-mumbai-2284511) |
+| **Worley** | Trainee Electrical Designer | Kolkata | ₹15k a month | Dec 19 | [Apply →](https://tivrin.com/jobs/trainee-electrical-designer-worley-kolkata-2185599) |
+| **Mace** | Asso. QA/QC CSA | Mumbai | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/asso-qa-qc-csa-mace-mumbai-2284437) |
+| **Hero MotoCorp** | Homologation Engineer | Jaipur | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/homologation-engineer-hero-motocorp-jaipur-2228726) |
+| **Hero MotoCorp** | Body Engineering-Design | Jaipur | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/body-engineering-design-hero-motocorp-jaipur-2228681) |
+| **Micron Technology** | Engineer, Manufacturing | Gujarat | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/engineer-manufacturing-micron-technology-gujarat-2226562) |
+| **Idemia** | Product Design Engineering 1 | Noida | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/product-design-engineering-1-idemia-noida-2190195) |
+| **Assystem** | Electrical Design Engineer | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/electrical-design-engineer-assystem-bengaluru-2301919) |
+| **RPG Group (CEAT, KEC, RPG companies)** | AM - Training Center & Product Gallery (RRPL_JR_1354) | India | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/am-training-center-and-product-gallery-rrpl-jr-1354-rpg-group-ceat-kec-rpg-companies-india-2298259) |
+| **Sperton Global AS** | MS Firmware Engineer – Embedded Systems (IFE Audio) | Navi Mumbai | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/ms-firmware-engineer-embedded-systems-ife-audio-sperton-global-as-navi-mumbai-2178460) |
+| **TeamPlus** | Project Engineer | Hyderabad | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/project-engineer-teamplus-hyderabad-2283826) |
+| **HP** | Supply Planner | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/supply-planner-hp-bengaluru-2218016) |
+| **Marriott International** | AsstMgr-Purchasing | Ahmedabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/asstmgr-purchasing-marriott-international-ahmedabad-2191299) |
+| **G4S** | Front Office Executive | Tamil Nadu | See listing | Dec 23 | [Apply →](https://tivrin.com/jobs/front-office-executive-g4s-india-2284117) |
+| **RPG Group (CEAT, KEC, RPG companies)** | Officer - Survey | India | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/officer-survey-rpg-group-ceat-kec-rpg-companies-india-2298257) |
+| **District Administration Bemetara** | View (328 KB) D.E.O patra abhyarthiyo ki variyata suchi (304 KB) D.E.O… | Bemetara | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/view-328-kb-d-e-o-patra-abhyarthiyo-ki-variyata-suchi-304-kb-d-e-o-dawa-aaptti-nirakaran-uprant-aapatra-suchi-3-mb-d-e-o-dawa-aapatti-nirakaran-231-kb-d-e-o-dawa-apatti-nirakarn-uprant-patra-suchi-310-kb-ag-3-dawa-apatti-nirakaran-uprant-apatra-suchi-5-mb-ag-3-dawa-apatti-nirakan-uprant-district-administration-bemetara-bemetara-2236863) |
 | **Expleo** | Quality Control | Bengaluru | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/quality-control-expleo-bengaluru-1991951) |
+| **Emerson** | Product Certification Engineer | Pune | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/product-certification-engineer-emerson-pune-2238912) |
+| **Cisco** | ASIC Engineer | Bengaluru, Hyderabad | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/asic-engineer-cisco-bengaluru-2293692) |
+| **Weekday** | Interior Designer | Ranchi | ₹4.5 L–₹5 L a year | Dec 19 | [Apply →](https://tivrin.com/jobs/interior-designer-weekday-ranchi-2207142) |
+| **Yash Technologies** | Project Coordinator - Inventory Job | Bengaluru | See listing | Dec 22 | [Apply →](https://tivrin.com/jobs/project-coordinator-inventory-job-yash-technologies-bengaluru-2292828) |
+| **Assystem** | Procurement Engineer – Civil Infrastructure Engineering & Design | Gurugram | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/procurement-engineer-civil-infrastructure-engineering-and-design-assystem-gurugram-2301946) |
+| **Ericsson** | Automated Operations Engineer | Noida | See listing | Dec 21 | [Apply →](https://tivrin.com/jobs/automated-operations-engineer-ericsson-noida-2228200) |
+| **Cad Crowd** | Design Change Records (CAD + Simulation) – Paid Archive Project | Remote | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/design-change-records-cad-simulation-paid-archive-project-cad-crowd-india-2660068) |
+| **Cad Crowd** | 3D Fully Working Nathan Airchime Raised Latter K5LLA | Remote | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/3d-fully-working-nathan-airchime-raised-latter-k5lla-cad-crowd-india-2660067) |
+| **Gratitude** | Purchase Order Associate | Nagpur | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/purchase-order-associate-gratitude-nagpur-2640553) |
+| **Konecranes** | Design Engineer, Liftrucks | Pune | See listing | Dec 20 | [Apply →](https://tivrin.com/jobs/design-engineer-liftrucks-konecranes-pune-2296014) |
+| **Velaura** | Design Verification Engineer - Memory Subsystem - Bangalore | Bengaluru | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/design-verification-engineer-memory-subsystem-bangalore-velaura-bengaluru-2639391) |
+| **PriMove Infrastructure Development Consultants** | Tourism Expert | Amravati +2 | See listing | Dec 20 | [Apply →](https://tivrin.com/jobs/tourism-expert-primove-infrastructure-development-consultants-amravati-2246265) |
+| **PriMove Infrastructure Development Consultants** | Statistics Officer | Amravati +2 | See listing | Dec 20 | [Apply →](https://tivrin.com/jobs/statistics-officer-primove-infrastructure-development-consultants-amravati-2246264) |
+| **Cad Crowd** | CAD drafting support on a roofing consulting project. | Remote | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/cad-drafting-support-on-a-roofing-consulting-project-cad-crowd-india-2660064) |
+| **BMW TechWorks** | Concept Design Engineer | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/concept-design-engineer-bmw-techworks-pune-2668881) |
+| **Airbus pioneers** | Quality Control Specialist (C295) | Secunderabad | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/quality-control-specialist-c295-airbus-pioneers-secunderabad-2668462) |
 | **Cummins** | EML Fatigue Lab - JSM 1 | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/eml-fatigue-lab-jsm-1-cummins-pune-1947958) |
-| **Hilton** | Purchase Executive | Goa | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/purchase-executive-hilton-goa-1947844) |
-| **Hilton** | Mixologist | Hyderabad | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/mixologist-hilton-hyderabad-1947846) |
-| **Kelvion Holding GmbH** | Copy of SAP VC Expert (all genders) | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/copy-of-sap-vc-expert-all-genders-kelvion-holding-gmbh-pune-2033955) |
-| **Eaton** | Demand Analyst | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/demand-analyst-eaton-pune-2176886) |
-| **Veolia** | Associate Design Engineer | Chennai | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/associate-design-engineer-veolia-chennai-1990758) |
-| **Veolia** | Associate PLC Programmer | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/associate-plc-programmer-veolia-bengaluru-1990760) |
-| **Veolia** | Associate Project Engineer | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/associate-project-engineer-veolia-bengaluru-1990763) |
-| **Quest Global** | CMMS Engineer (Asset Register and BOM) | Bengaluru | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/cmms-engineer-asset-register-and-bom-quest-global-bengaluru-1846735) |
-| **Quest Global** | Electrical Engineer | Chennai | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/electrical-engineer-quest-global-chennai-1846747) |
-| **Marsh McLennan** | Oliver Wyman - Specialist – Contingent Workforce Operations (Vendor and… | Gurugram, Mumbai | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/oliver-wyman-specialist-contingent-workforce-operations-vendor-and-stakeholder-coordination-gurugram-or-mumbai-marsh-mclennan-gurugram-1846462) |
-| **Yash Group OF Industries** | Mechanical Engineer (Fresher) | Wai | ₹21k–₹26k a month | Dec 12 | [Apply →](https://tivrin.com/jobs/mechanical-engineer-fresher-yash-group-of-industries-wai-1733286) |
-| **Rehlko Energy** | Purchase Executive | Pune | See listing | Dec 16 | [Apply →](https://tivrin.com/jobs/purchase-executive-rehlko-energy-pune-1889822) |
-| **Ebfr** | Apprentice - Design Engineering | Pune | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/apprentice-design-engineering-ebfr-pune-1991123) |
-| **Bolt Farm** | Maintenance Leader | Tamil Nadu | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/maintenance-leader-bolt-farm-tamil-nadu-1793412) |
-| **Macecareers** | Asso QA/QC CSA | Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/asso-qa-qc-csa-macecareers-mumbai-2000312) |
-| **Macecareers** | Mechanical SME | Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/mechanical-sme-macecareers-mumbai-1999390) |
-| **Macecareers** | Commissioning SME (Elect) | Mumbai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/commissioning-sme-elect-macecareers-mumbai-1999797) |
-| **Flight Centre Travel Group** | Building Service Engineer (Revised) | Bay | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/building-service-engineer-revised-flight-centre-travel-group-bay-2042099) |
-| **Cummins** | Supply Chain Planner | Pune | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/supply-chain-planner-cummins-pune-1947976) |
-| **Flight Centre Travel Group** | Groundskeeper - Facilities Management and Development | Solan | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/groundskeeper-facilities-management-and-development-flight-centre-travel-group-solan-2162387) |
-| **Totallyvets** | Join our Veterinarian Locum Network | Manwath | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/join-our-veterinarian-locum-network-totallyvets-manwath-2071933) |
-| **Totallyvets** | CA Vet - Overnight Service | Manwath | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/ca-vet-overnight-service-totallyvets-manwath-2071934) |
-| **Totallyvets** | Expressions of Interest - Afterhours Veterinarian | Manwath | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/expressions-of-interest-afterhours-veterinarian-totallyvets-manwath-2071931) |
-| **HCLTech** | Analyst (Support & Operations) | Noida | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/analyst-support-and-operations-hcltech-noida-2070445) |
-| **Peridotgroup** | Engineer, Technical Operations | Rajasthan | See listing | Dec 15 | [Apply →](https://tivrin.com/jobs/engineer-technical-operations-peridotgroup-rajasthan-2057468) |
-| **TotalEnergies** | VIE – Gas & LNG Asset Analyst (M/F) – India | India | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/vie-gas-and-lng-asset-analyst-m-f-india-totalenergies-india-1999807) |
-| **SGS** | PCN RTFI Coordinator - Adnoc Approved - UAE | Chennai | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/pcn-rtfi-coordinator-adnoc-approved-uae-sgs-chennai-1892275) |
-| **Aditya Birla Group** | Diploma Engineer Trainee | Gujarat | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/diploma-engineer-trainee-aditya-birla-group-gujarat-1670590) |
-| **Themuralgroup** | Production Associate | Tamil Nadu | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/production-associate-themuralgroup-tamil-nadu-1744408) |
-| **Aurassure** | Service Engineer | Ahmedabad | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/service-engineer-aurassure-ahmedabad-1992352) |
-| **Conservation Legacy** | Visitor Use Management Assistant (52 Weeks) - AmeriCorps | Uttarakhand | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/visitor-use-management-assistant-52-weeks-americorps-conservation-legacy-uttarakhand-1792982) |
-| **Conservation Legacy** | Interpretive Assistant (20 Weeks) - AmeriCorps | Uttarakhand | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/interpretive-assistant-20-weeks-americorps-conservation-legacy-uttarakhand-1792929) |
-| **Conservation Legacy** | Biology Assistant (12 Weeks) - AmeriCorps | Arunachal Pradesh | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/biology-assistant-12-weeks-americorps-conservation-legacy-arunachal-pradesh-1792847) |
-| **Marriott International** | Assistant Manager - Purchasing | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/assistant-manager-purchasing-marriott-international-bengaluru-1841291) |
-| **Morphle** | CNC Programmer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/cnc-programmer-morphle-bengaluru-1992895) |
-| **Aditya Birla Group** | DH Projects (Safety) | Banka | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/dh-projects-safety-aditya-birla-group-banka-1670589) |
-| **Aditya Birla Group** | Staff - Production VAP CaCl2 | Nagda | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/staff-production-vap-cacl2-aditya-birla-group-nagda-1670588) |
-| **FutureWorks Studios** | Conformist | Mumbai | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/conformist-futureworks-studios-mumbai-1638293) |
-| **Morphle** | Electronics Assembly Generalist | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/electronics-assembly-generalist-morphle-bengaluru-1992894) |
-| **Icfcjb** | Advanced Embedded Engr | Bengaluru | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/advanced-embedded-engr-icfcjb-bengaluru-1648809) |
-| **G2Design Interior** | Interior Designer | Nagpur | ₹2.8 L–₹3 L a year | Dec 11 | [Apply →](https://tivrin.com/jobs/interior-designer-g2design-interior-nagpur-2214435) |
-| **urban filtration** | Design engineer water treatment | Faridabad | ₹30k–₹50k a month | Dec 11 | [Apply →](https://tivrin.com/jobs/design-engineer-water-treatment-urban-filtration-faridabad-2155914) |
-| **Morphle** | Procurement Engineer | Bengaluru | See listing | Dec 14 | [Apply →](https://tivrin.com/jobs/procurement-engineer-morphle-bengaluru-1992891) |
-| **INSC IND GBS India** | Field Service Engineer Junior - Hyderabad | Hyderabad | See listing | Dec 12 | [Apply →](https://tivrin.com/jobs/field-service-engineer-junior-hyderabad-insc-ind-gbs-india-hyderabad-2149658) |
-| **USV** | Apprentice engineer Electrical | Navi Mumbai | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/apprentice-engineer-electrical-usv-navi-mumbai-1555590) |
-| **Micron** | Automation Intern | Sanand | See listing | Dec 11 | [Apply →](https://tivrin.com/jobs/automation-intern-micron-sanand-2113817) |
+| **Ball Corporation** | Jr. Engineer - QC Inspector | Andhra Pradesh | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/jr-engineer-qc-inspector-ball-corporation-andhra-pradesh-2217343) |
+| **Burckhardt Compression** | EMSR Engineer | Pune | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/emsr-engineer-burckhardt-compression-pune-2214826) |
+| **Aditya Birla Group** | Support SI Production Casting PJB ST | Nagpur | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/support-si-production-casting-pjb-st-aditya-birla-group-nagpur-2640984) |
+| **Carl Zeiss India (Bangalore)** | Entwicklungsingenieur / Module Owner Digital Solutions - DUV Metrology… | Jena | See listing | Dec 19 | [Apply →](https://tivrin.com/jobs/entwicklungsingenieur-module-owner-digital-solutions-duv-metrology-m-w-x-2-jahre-befristet-carl-zeiss-india-bangalore-jena-2682692) |
+| **Ericsson** | L1FM Engineer- Transmission | Noida | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/l1fm-engineer-transmission-ericsson-noida-2228204) |
+| **Nvidia** | GPU Full-Chip Verification Engineer | Bengaluru | See listing | Dec 18 | [Apply →](https://tivrin.com/jobs/gpu-full-chip-verification-engineer-nvidia-bengaluru-2227343) |
 
 <p align="right"><a href="#india-fresher-off-campus--internship-jobs-2026">↑ Back to top</a></p>
 
