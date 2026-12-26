@@ -10,9 +10,9 @@
 
 # India Fresher, Off-Campus & Internship Jobs (2026)
 
-**Apply to any job in 1 click. Never fill out a career portal again.**
+**Upload your CV once. Apply in one click.**
 
-Daily auto-updated list of **285 live, verified India fresher, off-campus, and internship openings** across **188 employers**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
+Daily auto-updated list of **live, verified India fresher, off-campus, and internship openings**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (verified roles from employers' own career sites around the globe).
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
@@ -44,7 +44,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 
 - **Last synced:** `Sat, 26 Dec 2026 10:40:56 UTC`
 - **Live verified roles in this README:** **285** across **188** employers
-- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All 500,000+ Verified Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/Tivrin/global-remote-jobs-2026)
+- **Explore full India + Global index:** [Off-Campus Drives](https://tivrin.com/off-campus) · [Internships](https://tivrin.com/internships) · [All Verified Roles](https://tivrin.com/jobs) · [Global Remote & UAE/GCC Board](https://github.com/Tivrin/global-remote-jobs-2026)
 
 | Category | Open Roles | Focus |
 | :--- | :---: | :--- |
@@ -67,7 +67,7 @@ claude mcp add --transport http tivrin-public https://tivrin.com/mcp/public
 - [**Global Visa Sponsor & Eligibility Checker**](https://tivrin.com/tools/visa-checker) — Look up US H-1B, UK Skilled Worker, and Singapore EP sponsors + 5-country eligibility.
 - [**ATS Resume vs JD Match**](https://tivrin.com/tools/jd-match) — Grade resume-to-JD alignment and extract missing must-have skills.
 - [**Global Offer Compare**](https://tivrin.com/tools/offer-compare) — Compare competing total compensation, RSU equity, and tax across currencies.
-- [**100%-Remote Global Jobs Feed (10,700+ Roles)**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across 28 global markets.
+- [**100%-Remote Global Jobs Feed**](https://tivrin.com/feeds/generic-remote.xml) — Dedicated zero-auth XML feed of verified 100%-remote roles across the globe.
 - **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** Connect `https://tivrin.com/mcp/public` or run `npx -y github:Tivrin/tivrin-mcp-server` ([Connector Guide](https://tivrin.com/connector)).
 - [**Query Live Jobs in Claude, ChatGPT or Cursor (Zero-Auth MCP)**](https://tivrin.com/mcp/public) — Connect `https://tivrin.com/mcp/public` ([MCP setup & CLI](https://github.com/Tivrin/tivrin-mcp-server) · [Connector Guide](https://tivrin.com/connector)) with zero sign-in.
 
