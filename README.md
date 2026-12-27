@@ -15,8 +15,8 @@
 Daily auto-updated list of **live, verified India fresher, off-campus, and internship openings**, synced directly from official company career portals via [**Tivrin**](https://tivrin.com/go/github) (verified roles from employers' own career sites around the globe).
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=FACC15" alt="Install Tivrin Chrome Extension" /></a>
-  <a href="https://tivrin.com/off-campus"><img src="https://img.shields.io/badge/Browse_All_Jobs-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=FACC15" alt="Browse All Jobs on Tivrin" /></a>
+  <a href="https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo"><img src="https://img.shields.io/badge/Chrome_Extension-1--Click_Apply-111111?style=for-the-badge&logo=googlechrome&logoColor=8FA2FF" alt="Install Tivrin Chrome Extension" /></a>
+  <a href="https://tivrin.com/off-campus"><img src="https://img.shields.io/badge/Browse_All_Jobs-tivrin.com-111111?style=for-the-badge&logo=safari&logoColor=8FA2FF" alt="Browse All Jobs on Tivrin" /></a>
   <a href="https://t.me/tivrinjobs"><img src="https://img.shields.io/badge/Telegram_Alerts-@tivrinjobs-111111?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram Job Alerts" /></a>
   <a href="https://apps.apple.com/in/app/id6831881624"><img src="https://img.shields.io/badge/iOS-App_Store-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Tivrin iOS App" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.highlisted.app"><img src="https://img.shields.io/badge/Android-Google_Play-111111?style=for-the-badge&logo=googleplay&logoColor=white" alt="Tivrin Android App" /></a>
